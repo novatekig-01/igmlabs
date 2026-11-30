@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Lucas Cavalheiro · Medieval Blackwork · Têmpora Tattoo</title>
+<meta name="description" content="Lucas Cavalheiro, tatuador de medieval blackwork em Brasília. Agenda aberta: peça seu orçamento pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Cormorant+SC:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0807;--bg2:#120e0c;--card:#16110f;--line:#2b211d;
+  --txt:#ece3d6;--mut:#9c8f80;--red:#d3262b;--red2:#ff3b3f;--bone:#d8c7a8;
+  --r:6px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.06;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+svg{display:block}
+.wrap{width:min(1140px,100%);margin:0 auto;padding:0 24px;position:relative;z-index:1}
+.demo{position:relative;z-index:60;background:var(--red);color:#fff;text-align:center;font-size:13px;font-weight:600;padding:7px 12px}
+.goth{font-family:"UnifrakturMaguntia",serif;font-weight:400}
+.sc{font-family:"Cormorant SC",Georgia,serif;font-weight:700;letter-spacing:.12em}
+.kicker{font-family:"Cormorant SC";font-weight:700;color:var(--red2);letter-spacing:.3em;font-size:14px}
+h2.goth{font-size:clamp(42px,6vw,72px);line-height:1;margin:12px 0 16px;color:var(--bone)}
+.lead{color:var(--mut);font-size:18px;max-width:600px}
+section{padding:100px 0;position:relative}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:var(--r);font-weight:600;letter-spacing:.04em;transition:transform .2s,background .2s,box-shadow .2s;border:0;cursor:pointer}
+.btn svg{width:20px;height:20px}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 0 30px -6px rgba(211,38,43,.7)}
+.btn-red:hover{background:var(--red2);transform:translateY(-2px)}
+.btn-line{border:1px solid var(--bone);color:var(--bone)}
+.btn-line:hover{background:rgba(216,199,168,.08)}
+.cross{color:var(--red2)}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(10,8,7,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.logo{display:flex;align-items:baseline;gap:10px}
+.logo .goth{font-size:30px;color:var(--bone)}
+.logo small{color:var(--mut);font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+.links{display:flex;gap:28px;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+.links a{color:var(--mut)}.links a:hover{color:var(--red2)}
+.nav .btn{padding:10px 18px;font-size:14px}
+
+/* hero */
+.hero{min-height:calc(100vh - 100px);display:flex;align-items:center;padding:70px 0;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero::after{content:"";position:absolute;right:-10%;top:10%;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,rgba(211,38,43,.28),transparent 65%);pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.motto{font-family:"Cormorant SC";font-weight:700;letter-spacing:.32em;color:var(--red2);font-size:14px}
+.hero h1{font-size:clamp(56px,9vw,124px);line-height:.92;margin:18px 0 10px;color:var(--bone)}
+.hero .sub{font-family:"Cormorant SC";font-size:clamp(20px,2.4vw,28px);letter-spacing:.18em;color:var(--txt)}
+.hero .lead{margin-top:18px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.badges{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+.badge{border:1px solid var(--line);background:rgba(22,17,15,.8);padding:10px 16px;border-radius:var(--r);font-size:14px;color:var(--mut)}
+.badge b{color:var(--txt);margin-right:6px}
+.badge .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#3fd17a;margin-right:8px;box-shadow:0 0 10px #3fd17a}
+.emblem{aspect-ratio:3/4;border:1px solid var(--line);background:linear-gradient(180deg,#160f0d,#0d0a09);position:relative;border-radius:var(--r);overflow:hidden}
+.emblem svg{position:absolute;inset:0;width:100%;height:100%}
+.emblem .tag{position:absolute;left:14px;right:14px;bottom:14px;font-size:12px;color:var(--mut);background:rgba(10,8,7,.85);border:1px solid var(--line);padding:9px 12px;border-radius:var(--r)}
+
+/* estilo */
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.pill{border:1px solid var(--line);background:var(--card);padding:28px;border-radius:var(--r)}
+.pill .n{font-family:"UnifrakturMaguntia";color:var(--red2);font-size:40px;line-height:1}
+.pill h3{font-family:"Cormorant SC";font-size:24px;letter-spacing:.08em;margin:8px 0}
+.pill p{color:var(--mut)}
+
+/* flash */
+.flash{background:var(--bg2);border-block:1px solid var(--line)}
+.fgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+.fcard{border:1px solid var(--line);background:#e9dcc3;color:#1a1210;border-radius:var(--r);overflow:hidden;cursor:pointer;transition:transform .2s,box-shadow .2s;text-align:left;padding:0}
+.fcard:hover,.fcard[aria-pressed="true"]{transform:translateY(-4px);box-shadow:0 0 0 2px var(--red),0 16px 40px -18px rgba(211,38,43,.6)}
+.fcard svg{width:100%;aspect-ratio:1;background:#efe4cf}
+.fcard span{display:block;padding:10px 12px;font-family:"Cormorant SC";font-weight:700;font-size:16px;letter-spacing:.08em;border-top:1px solid #cdbb9b}
+.note{display:inline-block;margin-top:8px;font-size:13px;color:var(--mut);border:1px dashed var(--line);padding:6px 10px;border-radius:var(--r)}
+
+/* orçamento */
+.quote{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:start}
+.form{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px;display:grid;gap:16px}
+.form label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);display:grid;gap:8px}
+.form input,.form select,.form textarea{width:100%;padding:13px 14px;border-radius:var(--r);border:1px solid var(--line);background:#0e0b0a;text-transform:none;letter-spacing:0;font-size:15px}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--red)}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{padding:10px 14px;border-radius:var(--r);border:1px solid var(--line);background:#0e0b0a;font-size:14px;cursor:pointer;text-transform:none;letter-spacing:0}
+.seg button[aria-pressed="true"]{border-color:var(--red);background:rgba(211,38,43,.15);color:#fff}
+.form .btn{justify-content:center;width:100%}
+.chosen{font-size:14px;color:var(--bone);min-height:20px;text-transform:none;letter-spacing:0}
+
+/* passos */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.step{border-top:1px solid var(--red);padding-top:18px}
+.step .n{font-family:"Cormorant SC";color:var(--red2);font-size:14px;letter-spacing:.3em}
+.step h3{font-family:"Cormorant SC";font-size:24px;letter-spacing:.06em;margin:6px 0}
+.step p{color:var(--mut)}
+
+.final{text-align:center}
+.final .goth{font-size:clamp(46px,8vw,96px);color:var(--bone);line-height:1}
+.final .cta{justify-content:center}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mut);font-size:14px;position:relative;z-index:1}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:45;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 28px -8px rgba(37,211,102,.6)}
+.wa-float svg{width:30px;height:30px;color:#fff}
+
+@media (max-width:900px){
+  .hero .wrap,.quote{grid-template-columns:1fr}
+  .pillars,.steps{grid-template-columns:1fr}
+  .fgrid{grid-template-columns:repeat(2,1fr)}
+  .links{display:none}
+  .emblem{max-width:380px;width:100%;margin:0 auto}
+}
+@media (max-width:560px){
+  .wrap{padding:0 16px}
+  section{padding:72px 0}
+  .nav .btn span{display:none}
+  .logo small{display:none}
+}
+</style>
+</head>
+<body>
+
+<div class="demo">Site de demonstração feito pela NovaTech para Lucas Cavalheiro. Desenhos ilustrativos, não são trabalhos do artista.</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#topo"><span class="goth">Cavalheiro</span><small>Têmpora Tattoo</small></a>
+    <nav class="links">
+      <a href="#estilo">Estilo</a>
+      <a href="#flash">Flash</a>
+      <a href="#orcamento">Orçamento</a>
+    </nav>
+    <a class="btn btn-red" href="https://wa.me/5561982219972" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+      <span>Agenda aberta</span>
+    </a>
+  </div>
+</header>
+
+<main id="topo">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="motto"><span class="cross">✶</span> Until death do us art <span class="cross">✶</span></span>
+      <h1 class="goth">Lucas Cavalheiro</h1>
+      <div class="sub">Medieval Blackwork · Brasília</div>
+      <p class="lead">Anjos, cavaleiros, criaturas e alegorias em traço de gravura antiga, feitos para durar a vida inteira.</p>
+      <div class="cta">
+        <a class="btn btn-red" href="#orcamento">Pedir orçamento</a>
+        <a class="btn btn-line" href="https://www.instagram.com/cvlr.ttt/" target="_blank" rel="noopener">@cvlr.ttt</a>
+      </div>
+      <div class="badges">
+        <div class="badge"><span class="dot"></span><b>Agenda aberta</b></div>
+        <div class="badge"><b>9.992</b>seguidores</div>
+        <div class="badge"><b>351</b>publicações</div>
+      </div>
+    </div>
+    <div class="emblem" role="img" aria-label="Ilustração de elmo medieval">
+      <svg viewBox="0 0 300 400" fill="none" stroke="#d8c7a8" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="150" cy="170" r="120" stroke="#d3262b" stroke-width="1" opacity=".5"/>
+        <g stroke-width="2.4">
+          <path d="M96 250V160c0-36 24-64 54-64s54 28 54 64v90"/>
+          <path d="M96 250h108M110 250v26h80v-26"/>
+          <path d="M150 96v-24M140 72h20"/>
+          <path d="M108 168h84"/>
+        </g>
+        <g stroke-width="1.6">
+          <path d="M116 180v56M126 180v56M136 180v56M146 180v56M156 180v56M166 180v56M176 180v56M186 180v56"/>
+          <path d="M104 150c10-8 22-12 34-12M196 150c-10-8-22-12-34-12" opacity=".8"/>
+          <path d="M100 130l-6 4M200 130l6 4M102 118l-6 2M198 118l6 2" opacity=".7"/>
+        </g>
+        <path d="M150 300l-10 18h20Z" fill="#d3262b" stroke="none"/>
+        <text x="150" y="326" text-anchor="middle" fill="#9c8f80" stroke="none" font-family="Cormorant SC" font-size="15" letter-spacing="5">BRASÍLIA · BRASIL</text>
+      </svg>
+      <div class="tag">Ilustração. No site final entram fotos de trabalhos cicatrizados (HEALED), com autorização.</div>
+    </div>
+  </div>
+</section>
+
+<section id="estilo">
+  <div class="wrap">
+    <span class="kicker">O estilo</span>
+    <h2 class="goth">Medieval Blackwork</h2>
+    <p class="lead">Preto sólido e linhas de gravura, com a estética das iluminuras e xilogravuras antigas.</p>
+    <div class="pillars">
+      <div class="pill"><span class="n">I</span><h3>Autoral</h3><p>Peças desenhadas a partir da sua ideia, no traço do artista.</p></div>
+      <div class="pill"><span class="n">II</span><h3>Flash</h3><p>Desenhos prontos e exclusivos, publicados nos destaques FLASH.</p></div>
+      <div class="pill"><span class="n">III</span><h3>Cicatrizado</h3><p>O resultado depois de curado, nos destaques HEALED.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="flash" class="flash">
+  <div class="wrap">
+    <span class="kicker">Flash</span>
+    <h2 class="goth">Escolha seu flash</h2>
+    <p class="lead">Toque num desenho para levá-lo ao orçamento. No site final, os flashes disponíveis do artista entram aqui e saem da vitrine quando são tatuados.</p>
+    <span class="note">Exemplo: desenhos ilustrativos feitos para a demonstração.</span>
+    <div class="fgrid" id="fgrid"></div>
+  </div>
+</section>
+
+<section id="orcamento">
+  <div class="wrap quote">
+    <div>
+      <span class="kicker">Orçamento</span>
+      <h2 class="goth">Agenda aberta</h2>
+      <p class="lead">Conte a ideia, onde no corpo e o tamanho aproximado. O pedido chega organizado no WhatsApp do Lucas.</p>
+      <div class="steps" style="grid-template-columns:1fr;margin-top:30px">
+        <div class="step"><span class="n">I</span><h3>Você manda a ideia</h3><p>Pelo formulário ou escolhendo um flash.</p></div>
+        <div class="step"><span class="n">II</span><h3>Orçamento e data</h3><p>O valor e o horário são combinados direto com o artista.</p></div>
+        <div class="step"><span class="n">III</span><h3>Sessão</h3><p>A peça sai do papel e vai pra pele.</p></div>
+      </div>
+    </div>
+    <form class="form" id="f">
+      <label>Seu nome<input id="nome" required placeholder="Como te chamo?"></label>
+      <div><label style="margin-bottom:8px">Tipo</label>
+        <div class="seg" id="tipo"><button type="button" aria-pressed="true">Autoral</button><button type="button" aria-pressed="false">Flash</button></div>
+      </div>
+      <div class="chosen" id="chosen"></div>
+      <label>Sua ideia<textarea id="ideia" rows="3" placeholder="Ex.: cavaleiro com espada, anjo, criatura..."></textarea></label>
+      <label>Local do corpo
+        <select id="local"><option>Braço</option><option>Antebraço</option><option>Perna</option><option>Costas</option><option>Peito</option><option>Costela</option><option>Outro</option></select>
+      </label>
+      <label>Tamanho aproximado
+        <select id="tam"><option>Pequeno (até 10 cm)</option><option>Médio (10 a 20 cm)</option><option>Grande (20 cm ou mais)</option><option>Fechamento (costas, braço inteiro...)</option></select>
+      </label>
+      <button class="btn btn-red" type="submit">Enviar pelo WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<section class="final" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <span class="kicker">✶ Têmpora Tattoo ✶</span>
+    <div class="goth" style="margin:14px 0 26px">Until death do us art</div>
+    <div class="cta">
+      <a class="btn btn-red" href="https://wa.me/5561982219972" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      <a class="btn btn-line" href="https://www.google.com/maps/place/?q=place_id:ChIJR_CU5w47WpMRCPfOSJCuczQ" target="_blank" rel="noopener">Ver no Google Maps</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© Lucas Cavalheiro · Têmpora Tattoo · Brasília</span><span>Demonstração NovaTech</span></div></footer>
+
+<a class="wa-float" href="https://wa.me/5561982219972" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+</a>
+
+<script>
+const S='fill="none" stroke="#1a1210" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"';
+const FLASH=[
+ ["Espada",`<g ${S}><path d="M100 30v110M86 140h28M100 140v20M92 160h16"/><path d="M94 40l6-10 6 10" /><path d="M100 50v80" stroke-width="1"/></g>`],
+ ["Elmo",`<g ${S}><path d="M66 140V96c0-24 15-42 34-42s34 18 34 42v44H66Z"/><path d="M72 104h56M80 112v24M90 112v24M100 112v24M110 112v24M120 112v24M100 54V40"/></g>`],
+ ["Coração sagrado",`<g ${S}><path d="M100 150c-40-26-56-48-48-70 8-20 34-20 48 0 14-20 40-20 48 0 8 22-8 44-48 70Z"/><path d="M100 64V36M90 46h20M86 78l-8-10M114 78l8-10M100 70l0-10"/></g>`],
+ ["Morcego",`<g ${S}><path d="M100 90c-6-10-6-18 0-22 6 4 6 12 0 22Z"/><path d="M96 82c-20-20-46-18-60-6 12 2 18 10 20 20 10-8 24-6 36 0M104 82c20-20 46-18 60-6-12 2-18 10-20 20-10-8-24-6-36 0"/></g>`],
+ ["Lua e estrela",`<g ${S}><path d="M118 56a46 46 0 1 0 0 88 38 38 0 1 1 0-88Z"/><path d="M140 70l4 10 10 1-8 7 3 10-9-6-9 6 3-10-8-7 10-1Z"/></g>`],
+ ["Caveira",`<g ${S}><path d="M64 98c0-26 16-44 36-44s36 18 36 44c0 14-8 22-14 26v18H78v-18c-6-4-14-12-14-26Z"/><circle cx="86" cy="100" r="9"/><circle cx="114" cy="100" r="9"/><path d="M96 120l4-8 4 8M88 142v-10M100 142v-10M112 142v-10"/></g>`],
+ ["Cálice",`<g ${S}><path d="M70 50h60c0 34-12 52-30 54-18-2-30-20-30-54Z"/><path d="M100 104v30M80 150h40M86 134h28"/><path d="M76 62h48" stroke-width="1"/></g>`],
+ ["Rosa",`<g ${S}><path d="M100 70c-14 0-22 10-20 22 2 14 14 18 20 18s18-4 20-18c2-12-6-22-20-22Z"/><path d="M92 84c4-6 14-6 16 2-2 6-10 8-14 4M100 110v50M100 132c-10-6-22-4-26 4 10 2 20 0 26-4M100 146c10-6 22-4 26 4-10 2-20 0-26-4"/></g>`]
+];
+let tipo="Autoral",flashSel=null;
+const grid=document.getElementById("fgrid"),chosen=document.getElementById("chosen");
+const tipoBtns=[...document.querySelectorAll("#tipo button")];
+function setTipo(t){tipo=t;tipoBtns.forEach(b=>b.setAttribute("aria-pressed",b.textContent===t));
+ chosen.textContent= t==="Flash" ? (flashSel?`Flash escolhido: ${flashSel}`:"Escolha um flash na vitrine acima.") : "";}
+tipoBtns.forEach(b=>b.onclick=()=>setTipo(b.textContent));
+FLASH.forEach(([n,svg])=>{const c=document.createElement("button");c.type="button";c.className="fcard";c.setAttribute("aria-pressed","false");
+ c.innerHTML=`<svg viewBox="0 0 200 200">${svg}</svg><span>${n}</span>`;
+ c.onclick=()=>{flashSel=n;grid.querySelectorAll(".fcard").forEach(x=>x.setAttribute("aria-pressed",x===c));setTipo("Flash");document.getElementById("orcamento").scrollIntoView({behavior:"smooth"});};
+ grid.appendChild(c);});
+document.getElementById("f").addEventListener("submit",e=>{
+ e.preventDefault();
+ const nome=document.getElementById("nome").value.trim();
+ let m=`Salve, Lucas! Meu nome é ${nome} e vim pelo site. Quero um orçamento.\nTipo: ${tipo}${tipo==="Flash"&&flashSel?` (${flashSel})`:""}`;
+ const ideia=document.getElementById("ideia").value.trim();
+ if(ideia) m+=`\nIdeia: ${ideia}`;
+ m+=`\nLocal: ${document.getElementById("local").value}\nTamanho: ${document.getElementById("tam").value}`;
+ window.open(`https://wa.me/5561982219972?text=${encodeURIComponent(m)}`,"_blank","noopener");
+});
+</script>
+</body>
+</html>
