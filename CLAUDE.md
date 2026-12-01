@@ -51,30 +51,46 @@ Cada lead tem um único responsável. Um não atende lead de outro.
 - Se o responsável ativo da sessão não estiver claro, perguntar quem está falando antes de reservar.
 
 ### Estilo das mensagens sugeridas (1ª abordagem, follow-up, site, automação, qualquer oferta)
-Mensagem de WhatsApp de gente pra gente, persuasiva, que toca na dor do lead. Modelo aprovado pelo Isaac
-(Studio Art Ganesh, 24/11): 4 balões curtos.
-- **Formato:** 3 a 4 balões curtos (2 a 3 linhas cada), separados, para a pessoa copiar e mandar um por vez.
-  Tom de conversa: "Fala, tudo certo?", "você", "pra", "tá". Sem cara de anúncio, sem lista, sem
-  emoji em excesso (no máximo 1), sem "prezado", sem link solto no primeiro balão.
-- **Balão 1, gancho pessoal:** cumprimento + algo real e específico do lead (o estilo, um trabalho do
-  Instagram, o bairro, algo que ele disse na conversa). Um elogio sincero quando couber.
-- **Balão 2, a ferida:** o problema que ele tem hoje e o que está perdendo, de forma concreta e visual.
-  Exemplos de dor (escolher a que se aplica, sem inventar número):
-  - só Instagram: quem procura "tatuagem em <bairro>" no Google não acha ele, acha o concorrente;
-    o portfólio fica enterrado no feed e depende do algoritmo;
-  - site ruim, antigo ou fora do ar: o cliente abre, acha amador ou dá erro, e desiste antes de chamar;
-  - WhatsApp sem automação: o cliente manda mensagem enquanto ele tatua, fica sem resposta e fecha
-    com quem respondeu primeiro;
-  - muita pergunta repetida (preço, tamanho, endereço) tomando o tempo dele.
-- **Balão 3, a solução como cena:** o que muda na rotina dele, não a tecnologia ("o cliente vê seu
-  trabalho, monta o pedido e já chega no seu WhatsApp pronto pra fechar", "você só aparece pra tatuar").
-  Aqui entra o link do site de demonstração, quando houver.
-- **Balão 4, pergunta fácil:** fechar com uma pergunta de sim/não, sem pressão ("Quer que eu te
-  mostre funcionando com o nome do estúdio?", "O que achou?", "Faz sentido pra você?").
-- **Follow-up:** retomar a conversa anterior em 2 a 3 balões, lembrar a dor em uma frase e trazer algo
-  novo (o site pronto, um detalhe ajustado, uma ideia) em vez de só "e aí, viu?".
-- Nunca inventar números, resultados, clientes ou depoimentos para persuadir. A força vem de ser
-  específico sobre o lead e concreto sobre a dor.
+Atualizado em 01/12 a pedido do Gouveia, a partir de um material de abordagem de uso pessoal da equipe
+(não copiar esse material para o repositório; aqui só os princípios, em palavras nossas). Substitui o
+modelo antigo de 4 balões com link no 3º balão.
+
+**Regra de ouro: a 1ª mensagem abre conversa, não vende e não leva link.** Quem vende é a conversa depois
+do "pode mandar".
+
+- **Formato:** 2 a 3 balões curtos (1 a 2 frases cada), que cabem numa tela de celular, separados para a
+  pessoa copiar e mandar um por vez. **Uma pergunta só**, no último balão. Tom de conversa ("tudo bem?",
+  "pra", "você"). Sem lista, sem "prezado", sem travessão, sem emoji decorativo (no máximo 1).
+- **Quem eu sou, logo no 1º balão:** nome e o que a pessoa faz ("faço site pra estúdio de tattoo"). Se não
+  ficar claro, o lead acha que é cliente pedindo orçamento (aconteceu com o Lucas, 30/11).
+- **Gancho real e conferível:** um elogio específico (um trabalho, um estilo) e/ou uma observação concreta
+  que o lead consiga checar em 30 segundos (o link da bio não abre, no Google só aparece o Instagram, o
+  site atual não carrega). Só dizer "procurei no Google e não achei" se a pessoa realmente procurou.
+  Nunca inventar número, caso, cliente ou depoimento.
+- **Falar do negócio dele, não da ferramenta:** o que muda para o cliente dele (achar, escolher, mandar o
+  pedido já pronto no WhatsApp), nunca "faço com tal tecnologia".
+- **Pedir permissão antes do link:** o último balão pergunta algo como "posso te mandar o link?". O link do
+  site de demonstração vai num balão curto **depois** do "pode", sem nada de pitch junto.
+- **Exemplo de abertura** (2 balões): "Oi, tudo bem? Aqui é o Nome, de Brasília, faço site pra [tipo de
+  negócio]. Vi o trabalho de vocês e montei uma prévia de como o [Negócio] poderia aparecer pra quem
+  procura [serviço] aqui." / "Posso te mandar o link?"
+- **Follow-up (sempre com ângulo novo, nunca "conseguiu ver?"):** referência de cadência: dia 2 um lembrete
+  suave que dá a saída ("se não fizer sentido, me diz um 'não rolou' que eu paro de incomodar"); dia 5 um
+  ângulo novo (um problema típico do tipo de negócio, só o que a pessoa de fato observou); dia 9 um resumo
+  de uma linha do que já foi mostrado; dia 14 a última mensagem, educada, dizendo que vai parar de
+  escrever e deixando o contato. Depois disso, silêncio: só reabrir com motivo novo e real, nunca antes de
+  30 dias. O alerta do CRM continua contando 3 dias; a cadência é referência de conteúdo.
+- **Objeções (respostas curtas que terminam em pergunta, sem valor solto por texto; preço só na página de
+  proposta):**
+  - "já tenho site": validar e perguntar se ele está trazendo cliente novo ou só está no ar;
+  - "é feito com IA?": nunca negar; dizer que usa tecnologia no processo e propor julgar pelo resultado;
+  - "tá caro": não discutir; perguntar quanto custa por mês continuar sem aparecer;
+  - "me chama depois": aceitar, perguntar o que muda até lá, anotar data e motivo no CRM e voltar no dia;
+  - "não tenho interesse": agradecer e perguntar se é o assunto ou o momento.
+- **Quando o lead responde achando que somos cliente:** esclarecer em uma frase, sem se desculpar, e
+  voltar ao gancho.
+- **Volume:** no máximo 20 a 30 abordagens novas por dia por pessoa, uma a uma, adaptadas e espalhadas no
+  dia. Disparo em massa derruba o número.
 
 ### Proposta de site (padrão aprovado pelo Isaac em 24/11; vale para Isaac, Gouveia e Igor)
 Exemplo pronto: https://novatekig-01.github.io/igmlabs/demos/lk-piercer-proposta/ (`demos/lk-piercer-proposta/index.html`).
