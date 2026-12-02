@@ -86,11 +86,34 @@ do "pode mandar".
   - "é feito com IA?": nunca negar; dizer que usa tecnologia no processo e propor julgar pelo resultado;
   - "tá caro": não discutir; perguntar quanto custa por mês continuar sem aparecer;
   - "me chama depois": aceitar, perguntar o que muda até lá, anotar data e motivo no CRM e voltar no dia;
-  - "não tenho interesse": agradecer e perguntar se é o assunto ou o momento.
+  - "não tenho interesse": agradecer e perguntar se é o assunto ou o momento;
+  - "manda por texto / passa o preço": não soltar valor; oferecer a página de proposta ou 2 perguntas rápidas;
+  - "vou pensar" e sumiu: perguntar se ficou dúvida ou se é o momento (nunca responder com desconto);
+  - sumiu depois do preço: "assustou ou foi correria?", e se assustou, ajustar o escopo junto;
+  - "o que exatamente você faz?": o resultado em uma frase (quem procura [serviço] acha e escolhe vocês) e
+    devolver "hoje o cliente novo chega por onde?", sem lista de serviços;
+  - "faço eu mesmo com IA": concordar que dá, dizer o que entregamos além da ferramenta (texto que vira
+    cliente, acabamento, as horas dele de volta) e deixar a porta aberta, sem defender território.
+- **Quem respondeu não é o dono** (secretária, atendente, bot): dizer que não é cliente, deixar um recado curto
+  e específico e perguntar o melhor caminho até quem decide. Sem apresentação completa.
+- **2º canal no dia 3:** seguir o perfil, curtir um post ou responder um story com algo genuíno, sem repetir a
+  mensagem. Só para ficar familiar.
+- **Anotar a peça usada:** em Notas do CRM, junto com o envio, o código do guia ("dd/mm: 1ª msg WA-10 (Nome)"),
+  para o próximo follow-up seguir a sequência.
 - **Quando o lead responde achando que somos cliente:** esclarecer em uma frase, sem se desculpar, e
   voltar ao gancho.
 - **Volume:** no máximo 20 a 30 abordagens novas por dia por pessoa, uma a uma, adaptadas e espalhadas no
   dia. Disparo em massa derruba o número.
+- **Guia de consulta (privado, no Drive):** "Guia de abordagem - Cofre resumido (uso interno)",
+  id `1jMDRiXjYCUx8s_MgWk2XCN-lHyTZgekLvdaa2IBBUT4`
+  (https://docs.google.com/document/d/1jMDRiXjYCUx8s_MgWk2XCN-lHyTZgekLvdaa2IBBUT4/edit), na pasta
+  01 - Leads & Prospecção. Ler com Google Drive `read_file_content` só quando precisar, e só a seção
+  necessária: 0 atalhos · 1 regras · 2 crivo de 5 pontos · 3 nosso padrão · 4 as peças por código
+  (WA/FU/GK/DM/EM/OBJ/AU) · 5 anti-vácuo · 6 qual peça para cada resposta · 7 escolher nicho ·
+  8 rota dos 100 nichos (1ª mensagem, follow-up, objeção provável, o que vender primeiro, sinal de quente).
+  Consultar sempre que a lista tiver um nicho novo (fora de tattoo/piercing), o lead der uma objeção que
+  não está acima ou cair em secretária/bot. Se o guia e este arquivo divergirem, vale este arquivo.
+  Nunca copiar o conteúdo do guia para o repositório (é público).
 
 ### Proposta de site (padrão aprovado pelo Isaac em 24/11; vale para Isaac, Gouveia e Igor)
 Exemplo pronto: https://novatekig-01.github.io/igmlabs/demos/lk-piercer-proposta/ (`demos/lk-piercer-proposta/index.html`).
