@@ -90,11 +90,11 @@ h3{font-size:24px;letter-spacing:-.02em;line-height:1.15}
 .sec{padding:clamp(80px,10vw,130px) 0;border-top:1px solid var(--line)}
 .head{max-width:760px;margin-bottom:clamp(36px,5vw,56px)}
 
-.list{border-top:1px solid var(--line)}
+.list{position:relative;border-top:1px solid var(--line)}
+.list .ind{position:absolute;left:0;top:0;width:3px;height:0;background:linear-gradient(var(--vi2),var(--vi));border-radius:2px;transition:transform .5s var(--ease),height .5s var(--ease);pointer-events:none;z-index:2}
 .item{position:relative;display:grid;grid-template-columns:90px 170px 1fr auto;gap:24px;align-items:baseline;padding:34px 28px;border-bottom:1px solid var(--line);transition:background .3s}
-.item::before{content:"";position:absolute;left:0;top:-1px;bottom:-1px;width:3px;background:linear-gradient(var(--vi2),var(--vi));opacity:0;transition:opacity .3s}
-.item:hover,.item.on{background:var(--sf)}
-.item:hover::before,.item.on::before{opacity:1}
+.item.on{background:var(--sf)}
+.item h3{transition:color .3s}
 .item .n{font:700 20px/1 var(--head);color:var(--vi2)}
 .item .c{font:600 13px/1.3 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--mut)}
 .item h3{margin-bottom:8px}
@@ -270,7 +270,7 @@ footer li a:hover{color:var(--txt)}
       <h2 class="rv">Os estilos que <span class="g">saem daqui.</span></h2>
       <p class="lead rv">Do realismo em preto e cinza aos fechamentos de braço, os mesmos estilos que aparecem no Instagram do studio.</p>
     </div>
-    <div class="list rv">
+    <div class="list rv"><span class="ind" aria-hidden="true"></span>
       <div class="item on"><span class="n">01</span><span class="c">Realismo</span>
         <div class="txt"><h3>Preto e cinza</h3><p>Retratos e detalhes com profundidade e textura, do rosto à última sombra.</p></div>
         <a class="arrow" data-wa="Fala, Void! Vim pelo site e quero orçar uma tatuagem de realismo." href="#orcamento" target="_blank" rel="noopener">Orçar <svg><use href="#i-arrow"/></svg></a></div>
@@ -432,8 +432,18 @@ footer li a:hover{color:var(--txt)}
   function sc(){var y=scrollY;top.classList.toggle('on',y>10);fab.classList.toggle('on',y>hero.offsetHeight*.75)}
   addEventListener('scroll',sc,{passive:true});sc();
 
-  var items=document.querySelectorAll('.item');
-  items.forEach(function(it){it.addEventListener('mouseenter',function(){items.forEach(function(x){x.classList.remove('on')});it.classList.add('on')})});
+  /* a linha lateral acompanha a rolagem pelos itens da lista */
+  var list=document.querySelector('.list'),ind=list.querySelector('.ind'),items=[].slice.call(list.querySelectorAll('.item')),cur=-1;
+  function setOn(i){if(i===cur)return;cur=i;items.forEach(function(x,k){x.classList.toggle('on',k===i)});place()}
+  function place(){var it=items[cur];if(!it)return;ind.style.height=it.offsetHeight+'px';ind.style.transform='translateY('+it.offsetTop+'px)'}
+  function track(){
+    var mid=innerHeight*.4,best=0,bd=1e9;
+    items.forEach(function(it,k){var r=it.getBoundingClientRect(),c=r.top+r.height/2,d=Math.abs(c-mid);if(d<bd){bd=d;best=k}});
+    setOn(best);
+  }
+  var tick=false;addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(function(){track();tick=false})}},{passive:true});
+  addEventListener('resize',function(){place()});
+  track();place();
 
   var st={estilo:null,regiao:null,tamanho:null,tipo:null},msg=document.getElementById('msg'),send=document.getElementById('send'),ideia=document.getElementById('ideia');
   function build(){
