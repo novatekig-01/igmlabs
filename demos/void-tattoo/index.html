@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0a0810">
+<title>Void Tattoo · Studio de Tatuagem em Brasília</title>
+<meta name="description" content="Sua pele, suas escolhas, suas histórias. Studio de tatuagem na Asa Sul, Brasília, com artistas premiados. Monte seu orçamento e chame no WhatsApp.">
+<meta property="og:title" content="Void Tattoo · Studio de Tatuagem em Brasília">
+<meta property="og:description" content="Sua pele, suas escolhas, suas histórias. Artistas premiados na Asa Sul.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%237a3fe0'/%3E%3Cpath d='M18 40c0-12 9-20 20-18 8 1 10 9 4 12-5 3-12 0-12-6' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#09070e;--bg2:#0f0c16;--panel:#141020;--panel2:#1a1528;--line:#2a2240;--line2:#3a2f58;
+  --txt:#f3f0f8;--mut:#9d95b3;--vi:#9b5cff;--vi2:#bb8cff;--vid:#6a31d6;
+  --head:"Syne","Arial",sans-serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--txt);font:300 16.5px/1.7 var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button,input,textarea{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+svg{display:block}
+::selection{background:var(--vi);color:#fff}
+:focus-visible{outline:2px solid var(--vi2);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1200px,100%);margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(40px,5.4vw,80px);margin:22px 0 24px}
+h2{font-size:clamp(34px,4.6vw,62px);margin:14px 0 16px}
+h3{font-size:24px;line-height:1.15}
+.vi{color:var(--vi2)}
+.kick{display:inline-flex;align-items:center;gap:12px;font:600 12px/1.3 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--vi2)}
+.kick::before{content:"";width:22px;height:2px;background:var(--vi)}
+.lead{font-size:clamp(16.5px,1.4vw,18.5px);color:#cbc5da;max-width:560px}
+.mut{color:var(--mut)}
+.note{display:flex;gap:10px;align-items:flex-start;margin-top:24px;font-size:13px;line-height:1.55;color:var(--mut)}
+.note svg{flex:none;width:15px;height:15px;margin-top:2px;color:var(--vi2)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:999px;font:600 14px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;transition:transform .3s var(--ease),background .3s,border-color .3s,box-shadow .3s;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-vi{background:linear-gradient(135deg,var(--vi),var(--vid));color:#fff;box-shadow:0 16px 36px -14px rgba(155,92,255,.8)}
+.btn-vi:hover{transform:translateY(-2px);box-shadow:0 20px 40px -14px rgba(155,92,255,.95)}
+.btn-ghost{border:1px solid var(--line2);color:var(--txt)}
+.btn-ghost:hover{border-color:var(--vi);color:var(--vi2)}
+
+.bar{background:linear-gradient(90deg,#2a1560,#4a23a3,#2a1560);color:#efe7ff;font:500 13px/1.4 var(--sans);text-align:center;padding:10px 20px;letter-spacing:.02em}
+.bar a{border-bottom:1px solid rgba(239,231,255,.55);margin-left:6px;white-space:nowrap}
+
+.top{position:sticky;top:0;z-index:50;background:rgba(9,7,14,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
+.top.on{border-color:var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo svg{width:40px;height:40px}
+.logo b{font:800 20px/1 var(--head);letter-spacing:.14em}
+.logo small{display:block;font:500 9.5px/1 var(--sans);letter-spacing:.34em;text-transform:uppercase;color:var(--mut);margin-top:5px}
+.nav{display:flex;gap:32px;font:500 13px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#cbc5da}
+.nav a{padding:8px 0;position:relative}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--vi);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.nav a:hover{color:#fff}.nav a:hover::after{transform:scaleX(1)}
+.top .btn{min-height:44px;padding:0 22px;font-size:12.5px}
+
+.hero{position:relative;overflow:hidden;padding:clamp(48px,7vw,96px) 0 clamp(50px,6vw,80px)}
+.hero::before{content:"";position:absolute;width:900px;height:900px;right:-260px;top:-300px;background:radial-gradient(circle,rgba(155,92,255,.28),transparent 62%);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,5vw,80px);align-items:center}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.facts{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:40px;padding-top:26px;border-top:1px solid var(--line);font-size:14px;color:var(--mut)}
+.facts span{display:inline-flex;align-items:center;gap:9px}
+.facts svg{width:16px;height:16px;color:var(--vi2)}
+.facts b{font-weight:600;color:var(--txt)}
+
+.mask{position:relative;width:min(470px,100%);margin:0 auto;aspect-ratio:4/5;border-radius:28px;overflow:hidden;background:radial-gradient(100% 70% at 50% 35%,#3a1d7a 0%,#1b1040 45%,#0b0714 100%);border:1px solid var(--line2);box-shadow:0 50px 90px -40px rgba(106,49,214,.7)}
+.mask::before{content:"";position:absolute;inset:0;opacity:.35;background-image:repeating-linear-gradient(115deg,rgba(255,255,255,.05) 0 1px,transparent 1px 26px)}
+.mask svg.art{position:absolute;left:50%;top:48%;width:78%;transform:translate(-50%,-50%);filter:drop-shadow(0 0 28px rgba(155,92,255,.55))}
+.mask .pulse{position:absolute;left:50%;top:48%;width:70%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);border:1px solid rgba(187,140,255,.28);animation:pl 5s ease-out infinite}
+.mask .pulse.p2{animation-delay:2.5s}
+@keyframes pl{0%{transform:translate(-50%,-50%) scale(.7);opacity:.9}100%{transform:translate(-50%,-50%) scale(1.45);opacity:0}}
+.mask .tag{position:absolute;left:16px;bottom:16px;right:16px;display:flex;justify-content:space-between;gap:10px;font:600 11px/1.3 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:#d9c9ff}
+.cap{text-align:center;margin-top:16px;font-size:12.5px;color:var(--mut)}
+
+.strip{background:linear-gradient(90deg,var(--vid),var(--vi));color:#fff;overflow:hidden;padding:16px 0}
+.track{display:flex;width:max-content;animation:mq 38s linear infinite}
+.track span{display:inline-flex;align-items:center;gap:30px;padding-right:30px;font:700 clamp(18px,2vw,26px)/1 var(--head);letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+.track i{width:8px;height:8px;background:#fff;transform:rotate(45deg);display:block}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+.sec{padding:clamp(80px,10vw,130px) 0;position:relative}
+.head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:clamp(36px,5vw,56px)}
+.head .lead{justify-self:end}
+
+.styles{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.st{position:relative;border:1px solid var(--line);border-radius:20px;background:linear-gradient(180deg,var(--panel2),var(--panel));overflow:hidden;transition:transform .45s var(--ease),border-color .45s}
+.st:hover{transform:translateY(-6px);border-color:rgba(155,92,255,.6)}
+.st .pic{aspect-ratio:4/4.4;display:grid;place-items:center;background:radial-gradient(80% 70% at 50% 40%,rgba(155,92,255,.2),transparent 70%);color:var(--vi2)}
+.st .pic svg{width:62%;height:auto}
+.st .in{padding:6px 22px 24px}
+.st h3{margin-bottom:6px}
+.st p{font-size:14.5px;color:var(--mut)}
+.st .num{position:absolute;top:16px;right:18px;font:700 13px/1 var(--head);color:var(--line2);letter-spacing:.1em}
+
+.artists{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ar-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.ar-grid>*,.hero .wrap>*,.visit>*{min-width:0}
+.award{display:flex;gap:20px;align-items:center;margin-top:30px;padding:22px 24px;border:1px solid var(--line2);border-radius:18px;background:var(--panel)}
+.award svg{width:46px;height:46px;flex:none;color:var(--vi2)}
+.award b{display:block;font:700 20px/1.2 var(--head)}
+.award span{font-size:14.5px;color:var(--mut)}
+.steps{display:grid;gap:0;border-top:1px solid var(--line)}
+.steps div{display:flex;gap:20px;padding:24px 0;border-bottom:1px solid var(--line)}
+.steps b{font:700 22px/1.2 var(--head);color:var(--vi);min-width:38px}
+.steps strong{display:block;font:700 22px/1.2 var(--head);margin-bottom:4px}
+.steps span{color:var(--mut);font-size:15.5px}
+
+.quote{display:grid;grid-template-columns:1.15fr .85fr;gap:24px;align-items:start}
+.quote>*{min-width:0}
+.qbox{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:clamp(24px,3.4vw,42px)}
+.q+.q{margin-top:28px;padding-top:28px;border-top:1px solid var(--line)}
+.q h3{font-size:22px;display:flex;gap:12px;align-items:baseline;margin-bottom:6px}
+.q h3 span{font:600 12px/1 var(--sans);color:var(--vi2);letter-spacing:.14em}
+.q .hint{font-size:13px;color:var(--mut);margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:9px 18px;border:1px solid var(--line2);border-radius:999px;background:var(--bg2);font:500 14.5px/1.25 var(--sans);color:#ddd7ea;text-align:left;max-width:100%;transition:all .2s}
+.chip:hover{border-color:var(--vi)}
+.chip svg{width:14px;height:14px;flex:none;display:none}
+.chip[aria-pressed="true"]{background:linear-gradient(135deg,var(--vi),var(--vid));border-color:transparent;color:#fff}
+.chip[aria-pressed="true"] svg{display:block}
+.field{width:100%;min-height:50px;padding:12px 16px;border-radius:14px;border:1px solid var(--line2);background:var(--bg2);font-size:15px;color:var(--txt);resize:vertical}
+.field::placeholder{color:#6f6785}
+.field:focus{outline:none;border-color:var(--vi)}
+.preview{position:sticky;top:100px;background:linear-gradient(180deg,#171127,#100c1b);border:1px solid var(--line);border-radius:24px;padding:24px;box-shadow:0 40px 80px -40px rgba(0,0,0,.9)}
+.pv-head{display:flex;gap:14px;align-items:center;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.pv-head .av{width:46px;height:46px;flex:none}
+.pv-head b{display:block;font:700 18px/1.15 var(--head)}
+.pv-head span{font-size:12.5px;color:var(--mut)}
+.bubble{position:relative;margin:22px 0 22px auto;max-width:94%;background:#20302a;color:#e9efe9;border-radius:14px 3px 14px 14px;padding:14px 16px 26px;font-size:14.5px;line-height:1.55;white-space:pre-line;overflow-wrap:anywhere}
+.bubble small{position:absolute;right:12px;bottom:7px;font-size:11px;color:#8fa596}
+.preview .btn{width:100%;white-space:normal;text-align:center;line-height:1.25}
+.pv-note{text-align:center;font-size:12.5px;color:var(--mut);margin-top:12px}
+
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.vi-card{border:1px solid var(--line);border-radius:22px;padding:34px;background:var(--panel)}
+.vi-card .kick{margin-bottom:16px}
+.vi-card h3{font-size:clamp(26px,2.8vw,34px);margin-bottom:10px}
+.vi-card p{color:var(--mut);margin-bottom:24px}
+.vi-card .acts{display:flex;flex-wrap:wrap;gap:10px}
+.vi-card .btn{min-height:48px;font-size:12.5px;padding:0 22px}
+.hours{display:grid;gap:6px;margin-bottom:24px;font-size:15px}
+.hours div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
+.hours span{color:var(--mut)}
+
+.final{position:relative;overflow:hidden;padding:clamp(76px,9vw,120px) 0;text-align:center;border-top:1px solid var(--line);background:radial-gradient(70% 90% at 50% 120%,rgba(155,92,255,.34),transparent 70%),var(--bg)}
+.final h2{font-size:clamp(38px,6.2vw,88px)}
+.final p{max-width:520px;margin:0 auto 34px;color:#cbc5da}
+
+footer{border-top:1px solid var(--line);padding:56px 0 28px;color:var(--mut);font-size:14px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:40px;border-bottom:1px solid var(--line)}
+footer h4{font:600 12px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--vi2);margin-bottom:16px}
+footer li{list-style:none;margin-bottom:8px}
+footer li a:hover{color:var(--txt)}
+.fbase{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px 30px;padding-top:24px;font-size:12.5px;color:#6f6785}
+
+.fab{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:linear-gradient(135deg,var(--vi),var(--vid));color:#fff;display:grid;place-items:center;box-shadow:0 16px 34px -12px rgba(155,92,255,.8);transform:translateY(120px);transition:transform .5s var(--ease)}
+.fab.on{transform:none}
+.fab svg{width:27px;height:27px}
+
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+.d1{transition-delay:.08s!important}.d2{transition-delay:.16s!important}.d3{transition-delay:.24s!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+
+@media (max-width:1080px){
+  .nav{display:none}
+  .styles{grid-template-columns:1fr 1fr}
+  .quote{grid-template-columns:1fr}
+  .preview{position:static}
+}
+@media (max-width:880px){
+  .hero .wrap,.ar-grid,.visit{grid-template-columns:1fr}
+  .head{grid-template-columns:1fr;gap:4px}
+  .head .lead{justify-self:start}
+  .fgrid{grid-template-columns:1fr 1fr}
+  .fgrid>div:first-child{grid-column:1/-1}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .wrap{padding:0 20px}
+  .bar{font-size:12px;padding:9px 16px}
+  .top .wrap{height:66px}
+  .logo svg{width:34px;height:34px}
+  .logo b{font-size:17px}
+  .logo small{display:none}
+  .top .btn{min-height:40px;padding:0 16px;font-size:11.5px;letter-spacing:.06em}
+  .hero-cta .btn{width:100%}
+  .kick{font-size:11px;letter-spacing:.2em}
+  .styles{grid-template-columns:1fr}
+  .st .pic{aspect-ratio:16/10}
+  .st .pic svg{width:38%}
+  .vi-card{padding:28px 22px}
+  .vi-card .btn{flex:1 1 auto}
+  .q h3{font-size:20px}
+  .fgrid{grid-template-columns:1fr}
+  .fab{right:16px;bottom:16px;width:54px;height:54px}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.42-.08-.12-.28-.2-.57-.34M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.89-9.88 9.89m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9a11.82 11.82 0 0 0-3.48-8.4Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.3-7-11.5a7 7 0 0 1 14 0C19 14.7 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.9 6.3.7-4.7 4.3 1.3 6.3L12 17l-5.6 3.2 1.3-6.3L3 9.6l6.3-.7Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 11v6M12 7.5v.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-award" viewBox="0 0 48 48"><circle cx="24" cy="19" r="12" fill="none" stroke="currentColor" stroke-width="2"/><path d="m24 12 2.2 4.7 5.1.6-3.8 3.5 1 5.1L24 23.3l-4.5 2.6 1-5.1-3.8-3.5 5.1-.6Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M17 29.5 13 43l11-5 11 5-4-13.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="v-mark" viewBox="0 0 64 64"><defs><linearGradient id="vg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b887ff"/><stop offset="1" stop-color="#6a31d6"/></linearGradient></defs><circle cx="32" cy="32" r="31" fill="#0f0a1c" stroke="#3a2f58" stroke-width="1.5"/><path d="M17 41c-1-12 7-21 18-20 9 1 12 11 5 15-6 3-13-1-12-7 1-4 5-5 8-3" fill="none" stroke="url(#vg)" stroke-width="5.5" stroke-linecap="round"/></symbol>
+</defs></svg>
+
+<div class="bar">Novo endereço: SRTVS Quadra 701, Bloco 01, Sala 705, Ed. Assis Chateaubriand.<a href="#visite">Como chegar</a></div>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="Void Tattoo, início"><svg><use href="#v-mark"/></svg><span><b>VOID</b><small>Tattoo Ink</small></span></a>
+    <nav class="nav" aria-label="Seções">
+      <a href="#estilos">Estilos</a>
+      <a href="#artistas">Artistas</a>
+      <a href="#orcamento">Orçamento</a>
+      <a href="#visite">Visite</a>
+    </nav>
+    <a class="btn btn-vi" data-wa="Fala, Void! Vim pelo site e quero orçar uma tatuagem." href="#orcamento" target="_blank" rel="noopener">Orçamento</a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kick rv">Studio de tatuagem · Asa Sul · Brasília</div>
+      <h1 class="rv d1">Sua pele, <span class="vi">suas escolhas,</span> suas histórias.</h1>
+      <p class="lead rv d2">Artistas premiados, atendimento com hora marcada e um espaço feito pra você escolher a tatuagem do seu jeito, do primeiro traço ao último detalhe.</p>
+      <div class="hero-cta rv d3">
+        <a class="btn btn-vi" href="#orcamento">Montar meu orçamento</a>
+        <a class="btn btn-ghost" data-wa="Fala, Void! Vim pelo site e quero saber mais." href="#orcamento" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Chamar no WhatsApp</a>
+      </div>
+      <div class="facts rv d3">
+        <span><svg><use href="#i-star"/></svg><b>4,9</b> no Google · 27 avaliações</span>
+        <span><svg><use href="#i-clock"/></svg><b>Seg a sáb</b> · 10h às 22h</span>
+        <span><svg><use href="#i-ig"/></svg><b>3.000+</b> no Instagram</span>
+      </div>
+    </div>
+    <figure class="rv d2">
+      <div class="mask" role="img" aria-label="Ilustração: máscara em espiral roxa, símbolo do Void Tattoo">
+        <span class="pulse"></span><span class="pulse p2"></span>
+        <svg class="art" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+          <defs><linearGradient id="sw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d6b8ff"/><stop offset=".5" stop-color="#9b5cff"/><stop offset="1" stop-color="#5a28bd"/></linearGradient></defs>
+          <path d="M52 128c-6-38 20-68 58-64 30 3 40 34 18 48-20 12-44-2-40-24 3-14 18-18 28-10" stroke="url(#sw)" stroke-width="16" stroke-linecap="round"/>
+          <path d="M146 150c12-8 20-20 22-34" stroke="url(#sw)" stroke-width="9" stroke-linecap="round" opacity=".7"/>
+          <circle cx="92" cy="96" r="5" fill="#fff" opacity=".9"/>
+        </svg>
+        <div class="tag"><span>Void</span><span>Tattoo Ink</span></div>
+      </div>
+      <figcaption class="cap">Ilustração. As fotos reais dos trabalhos entram com autorização.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="strip" aria-hidden="true"><div class="track">
+  <span>Artistas premiados <i></i> Realismo <i></i> Fechamentos <i></i> Oriental <i></i> Hora marcada <i></i> Asa Sul <i></i></span>
+  <span>Artistas premiados <i></i> Realismo <i></i> Fechamentos <i></i> Oriental <i></i> Hora marcada <i></i> Asa Sul <i></i></span>
+</div></div>
+
+<section class="sec" id="estilos">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="kick rv">O trabalho</div><h2 class="rv d1">Cada pele <span class="vi">uma história.</span></h2></div>
+      <p class="lead rv d2">Do realismo em preto e cinza aos fechamentos de braço: veja os estilos que aparecem no perfil do estúdio e escolha o seu.</p>
+    </div>
+    <div class="styles">
+      <article class="st rv"><span class="num">01</span>
+        <div class="pic"><svg viewBox="0 0 120 130" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M60 14c-20 0-32 16-32 36 0 24 12 44 32 44s32-20 32-44c0-20-12-36-32-36Z"/><path d="M40 50c4-6 12-8 18-4M80 50c-4-6-12-8-18-4"/><circle cx="48" cy="56" r="3"/><circle cx="72" cy="56" r="3"/><path d="M52 78c5 4 11 4 16 0M60 58v14"/><path d="M28 60c-6 10-8 24-4 38M92 60c6 10 8 24 4 38" opacity=".5"/></svg></div>
+        <div class="in"><h3>Realismo</h3><p>Retratos e detalhes em preto e cinza, com profundidade e textura.</p></div></article>
+      <article class="st rv d1"><span class="num">02</span>
+        <div class="pic"><svg viewBox="0 0 120 130" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M44 8c-6 30-8 60-4 114M76 8c6 30 8 60 4 114"/><path d="M42 30c10 6 26 6 36 0M41 52c11 6 27 6 38 0M41 74c11 6 27 6 38 0M42 96c10 6 26 6 36 0"/><path d="M52 40l8 10 8-10M52 62l8 10 8-10M52 84l8 10 8-10" opacity=".6"/></svg></div>
+        <div class="in"><h3>Fechamento de braço</h3><p>Projetos longos que cobrem o braço inteiro, com uma história só.</p></div></article>
+      <article class="st rv d2"><span class="num">03</span>
+        <div class="pic"><svg viewBox="0 0 120 130" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 100a20 20 0 0 1 40 0M30 100a20 20 0 0 1 40 0M50 100a20 20 0 0 1 40 0M70 100a20 20 0 0 1 40 0"/><path d="M20 78a20 20 0 0 1 40 0M40 78a20 20 0 0 1 40 0M60 78a20 20 0 0 1 40 0"/><path d="M30 56a20 20 0 0 1 40 0M50 56a20 20 0 0 1 40 0"/><path d="M60 14l-6 14M60 14l6 14M44 22c8 2 12 8 16 8s8-6 16-8" opacity=".7"/></svg></div>
+        <div class="in"><h3>Oriental</h3><p>Ondas, dragões e templos, com a força do traço oriental.</p></div></article>
+      <article class="st rv d3"><span class="num">04</span>
+        <div class="pic"><svg viewBox="0 0 120 130" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="60" cy="52" r="7"/><path d="M60 45c-10-4-20 2-18 12 1 7 8 10 14 8M60 59c-6 8-4 18 6 20 8 1 14-5 12-14M53 49c-8 0-14 8-10 16"/><path d="M60 80c0 14-2 30-4 44M58 100c-10-6-20-4-24 4 8 4 18 2 24-4Z" opacity=".7"/></svg></div>
+        <div class="in"><h3>Floral e detalhes</h3><p>Rosas e elementos delicados, com acabamento fino.</p></div></article>
+    </div>
+    <p class="note"><svg><use href="#i-info"/></svg><span>Ilustrações de exemplo. Os estilos seguem o que aparece no Instagram do estúdio; na versão final entram as fotos reais, com autorização.</span></p>
+  </div>
+</section>
+
+<section class="sec artists" id="artistas">
+  <div class="wrap ar-grid">
+    <div>
+      <div class="kick rv">Os artistas</div>
+      <h2 class="rv d1">Artistas <span class="vi">premiados.</span></h2>
+      <p class="lead rv d2">Na Void, quem tatua é gente com reconhecimento no ofício. Na versão final, cada artista ganha um espaço com portfólio e estilo.</p>
+      <div class="award rv d3"><svg><use href="#i-award"/></svg><div><b>Reconhecimento no ofício</b><span>Prêmios e artistas em destaque, como o estúdio apresenta no perfil.</span></div></div>
+    </div>
+    <div class="steps rv d1">
+      <div><b>01</b><span><strong>Conte sua ideia</strong>Estilo, região do corpo e tamanho. Se tiver referência, é só mandar.</span></div>
+      <div><b>02</b><span><strong>O artista avalia</strong>A equipe responde pelo WhatsApp e indica o melhor caminho para o seu projeto.</span></div>
+      <div><b>03</b><span><strong>Agende com hora marcada</strong>O atendimento é de segunda a sábado, das 10h às 22h.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="orcamento">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="kick rv">Orçamento</div><h2 class="rv d1">Monte a sua <span class="vi">tatuagem.</span></h2></div>
+      <p class="lead rv d2">Em poucos toques, sua ideia chega pronta no WhatsApp do estúdio, com estilo, região e tamanho. Menos conversa pra explicar, mais tempo pra criar.</p>
+    </div>
+    <div class="quote">
+      <div class="qbox rv">
+        <div class="q" data-q="estilo" data-mode="one">
+          <h3><span>01</span>Qual estilo?</h3><p class="hint">Escolha uma opção.</p>
+          <div class="chips">
+            <button type="button" class="chip" aria-pressed="false" data-v="realismo preto e cinza"><svg><use href="#i-check"/></svg>Realismo</button>
+            <button type="button" class="chip" aria-pressed="false" data-v="fechamento de braço"><svg><use href="#i-check"/></svg>Fechamento de braço</button>
+            <button type="button" class="chip" aria-pressed="false" data-v="oriental"><svg><use href="#i-check"/></svg>Oriental</button>
+            <button type="button" class="chip" aria-pressed="false" data-v="floral"><svg><use href="#i-check"/></svg>Floral</button>
+            <button type="button" class="chip" aria-pressed="false" data-v="ainda não sei o estilo"><svg><use href="#i-check"/></svg>Ainda não sei</button>
+          </div>
+        </div>
+        <div class="q" data-q="regiao" data-mode="one">
+          <h3><span>02</span>Em que região do corpo?</h3><p class="hint">Escolha uma opção.</p>
+          <div class="chips">
+            <button type="button" class="chip" aria-pressed="false" data-v="braço"><svg><use href="#i-check"/></svg>Braço</button>
+            <button type="button" class="chip" aria-pressed="false" data-v="perna"><svg><use href="#i-check"/></svg>Perna</button>
+            <button type="button" class="chip" aria-pressed="false" data-v="costas"><svg><use href="#i-check"/></svg>Costas</button>
+            <button type="button" class="chip" aria-pressed="false" data-v="peito"><svg><use href="#i-check"/></svg>Peito</button>
+            <button type="button" class="chip" aria-pressed="false" data-v="outra região"><svg><use href="#i-check"/></svg>Outra</button>
+          </div>
+        </div>
+        <div class="q" data-q="tamanho" data-mode="one">
+          <h3><span>03</span>Qual o tamanho?</h3><p class="hint">Escolha uma opção.</p>
+          <div class="chips">
+            <button type="button" class="chip" aria-pressed="false" data-v="pequena"><svg><use href="#i-check"/></svg>Pequena</button>
+            <button type="button" class="chip" aria-pressed="false" data-v="média"><svg><use href="#i-check"/></svg>Média</button>
+            <button type="button" class="chip" aria-pressed="false" data-v="grande"><svg><use href="#i-check"/></svg>Grande</button>
+            <button type="button" class="chip" aria-pressed="false" data-v="projeto fechado, de várias sessões"><svg><use href="#i-check"/></svg>Projeto de várias sessões</button>
+          </div>
+        </div>
+        <div class="q" data-q="tipo" data-mode="one">
+          <h3><span>04</span>É para quê?</h3><p class="hint">Escolha uma opção.</p>
+          <div class="chips">
+            <button type="button" class="chip" aria-pressed="false" data-v="minha primeira tatuagem"><svg><use href="#i-check"/></svg>Primeira tatuagem</button>
+            <button type="button" class="chip" aria-pressed="false" data-v="mais uma tatuagem, já tenho outras"><svg><use href="#i-check"/></svg>Já tenho outras</button>
+            <button type="button" class="chip" aria-pressed="false" data-v="cobertura de uma tatuagem antiga"><svg><use href="#i-check"/></svg>Cobertura</button>
+          </div>
+        </div>
+        <div class="q">
+          <h3><span>05</span>Sua ideia</h3><p class="hint">Opcional. Descreva em uma frase.</p>
+          <textarea class="field" id="ideia" rows="2" maxlength="160" placeholder="Ex.: dragão oriental no antebraço, com ondas"></textarea>
+        </div>
+      </div>
+      <aside class="preview rv d1" aria-label="Prévia da mensagem">
+        <div class="pv-head"><svg class="av"><use href="#v-mark"/></svg><div><b>Void Tattoo</b><span>Atendimento pelo WhatsApp</span></div></div>
+        <div class="bubble" id="msg" aria-live="polite"></div>
+        <a class="btn btn-vi" id="send" href="#orcamento" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Enviar pelo WhatsApp</a>
+        <p class="pv-note">Você confere a mensagem antes de enviar. Referências em imagem podem ser mandadas na conversa.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="visite" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="kick rv">Visite o studio</div><h2 class="rv d1">Estamos em <span class="vi">novo endereço.</span></h2></div>
+      <p class="lead rv d2">Na Asa Sul, com atendimento de segunda a sábado e hora marcada. Chame no WhatsApp para agendar.</p>
+    </div>
+    <div class="visit">
+      <div class="vi-card rv">
+        <div class="kick">Endereço</div>
+        <h3>SRTVS Quadra 701</h3>
+        <p>Bloco 01, Sala 705, Ed. Assis Chateaubriand<br>Asa Sul, Brasília · DF · 70.340-000</p>
+        <div class="acts"><a class="btn btn-vi" href="https://www.google.com/maps/search/?api=1&amp;query=SRTVS%20Quadra%20701%20Bloco%2001%20Sala%20705%20Edif%C3%ADcio%20Assis%20Chateaubriand%20Bras%C3%ADlia" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Como chegar</a></div>
+      </div>
+      <div class="vi-card rv d1">
+        <div class="kick">Atendimento</div>
+        <h3>Com hora marcada</h3>
+        <div class="hours"><div><b>Segunda a sábado</b><span>10h às 22h</span></div></div>
+        <div class="acts">
+          <a class="btn btn-ghost" data-wa="Fala, Void! Vim pelo site e quero agendar um horário." href="#orcamento" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+          <a class="btn btn-ghost" href="https://www.instagram.com/void_tattoo_ink/" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg>@void_tattoo_ink</a>
+        </div>
+      </div>
+    </div>
+    <p class="note"><svg><use href="#i-info"/></svg><span>Endereço e horário conforme o perfil do Instagram. Na versão final, confirmados com o estúdio.</span></p>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <div class="kick rv">Void Tattoo</div>
+    <h2 class="rv d1">Sua pele, suas escolhas, <span class="vi">suas histórias.</span></h2>
+    <p class="rv d2">Conte a sua ideia e a gente cuida do resto. Chame o studio no WhatsApp.</p>
+    <a class="btn btn-vi rv d3" data-wa="Fala, Void! Vim pelo site e quero orçar uma tatuagem." href="#orcamento" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Chamar no WhatsApp</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><a class="logo" href="#inicio" aria-label="Void Tattoo, voltar ao início"><svg><use href="#v-mark"/></svg><span><b>VOID</b><small>Tattoo Ink</small></span></a>
+        <p style="margin-top:18px;max-width:320px">Studio de tatuagem na Asa Sul, Brasília. Sua pele, suas escolhas, suas histórias.</p></div>
+      <div><h4>Onde estamos</h4><ul><li>SRTVS Quadra 701, Bloco 01</li><li>Sala 705, Ed. Assis Chateaubriand</li><li>Asa Sul · Brasília · DF</li></ul></div>
+      <div><h4>Contato</h4><ul>
+        <li><a data-wa="Fala, Void! Vim pelo site." href="#orcamento" target="_blank" rel="noopener">WhatsApp (61) 99127-3177</a></li>
+        <li><a href="https://www.instagram.com/void_tattoo_ink/" target="_blank" rel="noopener">Instagram @void_tattoo_ink</a></li></ul></div>
+    </div>
+    <div class="fbase"><span>Void Tattoo · Brasília-DF</span><span>Site de demonstração feito pela NovaTech. Ilustrações no lugar das fotos: as fotos reais entram com autorização do estúdio.</span></div>
+  </div>
+</footer>
+
+<a class="fab" id="fab" data-wa="Fala, Void! Vim pelo site e quero orçar uma tatuagem." href="#orcamento" target="_blank" rel="noopener" aria-label="Falar com a Void no WhatsApp"><svg><use href="#i-wa"/></svg></a>
+
+<script>
+(function(){
+  var NUM='5561991273177';
+  var wa=function(t){return 'https://wa.me/'+NUM+'?text='+encodeURIComponent(t)};
+  document.documentElement.classList.add('js');
+  document.querySelectorAll('[data-wa]').forEach(function(a){a.href=wa(a.getAttribute('data-wa'))});
+
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});els.forEach(function(el){io.observe(el)})}
+  else els.forEach(function(el){el.classList.add('in')});
+
+  var top=document.getElementById('top'),fab=document.getElementById('fab'),hero=document.querySelector('.hero');
+  function sc(){var y=scrollY;top.classList.toggle('on',y>10);fab.classList.toggle('on',y>hero.offsetHeight*.75)}
+  addEventListener('scroll',sc,{passive:true});sc();
+
+  var st={estilo:null,regiao:null,tamanho:null,tipo:null},msg=document.getElementById('msg'),send=document.getElementById('send'),ideia=document.getElementById('ideia');
+  function build(){
+    var L=['Fala, Void! Vim pelo site e quero orçar uma tatuagem.'];
+    if(st.estilo)L.push('• Estilo: '+st.estilo);
+    if(st.regiao)L.push('• Região: '+st.regiao);
+    if(st.tamanho)L.push('• Tamanho: '+st.tamanho);
+    if(st.tipo)L.push('• É '+st.tipo);
+    var i=ideia.value.trim();if(i)L.push('• Ideia: '+i);
+    L.push('Posso mandar as referências por aqui.');
+    return L.join('\n');
+  }
+  function render(){var t=build();msg.textContent=t;var s=document.createElement('small');s.textContent='agora';msg.appendChild(s);send.href=wa(t)}
+  document.querySelectorAll('.q[data-q]').forEach(function(q){
+    var k=q.getAttribute('data-q'),bs=q.querySelectorAll('.chip');
+    bs.forEach(function(b){b.addEventListener('click',function(){
+      var on=b.getAttribute('aria-pressed')==='true';
+      bs.forEach(function(x){x.setAttribute('aria-pressed','false')});
+      if(!on){b.setAttribute('aria-pressed','true');st[k]=b.getAttribute('data-v')}else st[k]=null;
+      render();
+    })});
+  });
+  ideia.addEventListener('input',render);
+  render();
+})();
+</script>
+</body>
+</html>
