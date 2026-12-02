@@ -129,6 +129,17 @@ e registrar em Notas "dd/mm: follow-up N enviado (Nome)". O alerta volta a conta
 ### Quando a pessoa diz que o lead respondeu / fechou / não quer
 Atualizar Etapa (Respondeu, Em negociação, Fechado, Sem interesse), Último contato = hoje e Notas.
 
+### Arquivar lead (recusou, não quer o serviço, número inválido ou descartado)
+Sempre que o lead recusar ou for descartado, **arquivar na hora**, sem esperar a pessoa pedir:
+1. CRM, aba Geral, na linha do lead: Etapa **"Sem interesse"**, Último contato = hoje, Próximo passo
+   "Encerrado: <motivo>" e em Notas "dd/mm: arquivado, <motivo> (Nome)". Não apagar a linha.
+2. Kaptar: Status (Q) "Sem interesse" e o motivo em Observações (T).
+3. Se o lead tem site de demonstração ou proposta no ar, seguir o procedimento "tirar o site do ar" abaixo.
+4. Confirmar na resposta: "arquivado, saiu da sua lista de pendências".
+Com Etapa "Sem interesse" o lead some das abas Isaac/Gouveia/Igor (que só mostram leads ativos) e dos
+relatórios do dia, e passa a aparecer na aba **Arquivados** do CRM. Nunca sugerir follow-up para lead
+arquivado. Para reativar (o lead voltou a responder), mudar a Etapa na Geral para "Respondeu".
+
 ### Procedimento padrão: lead recusou o site → tirar o site do ar
 Quando a pessoa disser que o lead não quer o site (Etapa "Sem interesse" por recusa), na mesma hora:
 1. Achar onde o site está hospedado (coluna S do Kaptar / Notas do CRM).
@@ -181,8 +192,9 @@ Os sócios trazem uma planilha nova de leads; ela entra no Kaptar com a coluna R
   H Situação do site · I Região · J Telefone · K Instagram · L Notas / histórico · M Follow-ups feitos ·
   N Próximo follow-up (fórmula) · O Dias sem atualizar (fórmula) · P Alerta (fórmula).
   N, O e P são ARRAYFORMULA na linha 4: nunca escrever nessas colunas.
-- Abas **Isaac**, **Gouveia**, **Igor**: só leitura, filtram a Geral pelo responsável e ordenam
-  pelos mais parados. Editar sempre na Geral.
+- Abas **Isaac**, **Gouveia**, **Igor**: só leitura, filtram a Geral pelo responsável, mostram só leads
+  ativos (Etapa diferente de "Sem interesse") e ordenam pelos mais parados. Editar sempre na Geral.
+- Aba **Arquivados**: só leitura, lista todos os leads com Etapa "Sem interesse" (recusaram / descartados).
 - Alerta: "Follow-up atrasado" (≥3 dias), "3+ follow-ups: avaliar encerrar", "Sem data: confirmar",
   "Em dia", "Encerrado" (Fechado / Sem interesse).
 
