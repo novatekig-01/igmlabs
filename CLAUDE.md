@@ -104,16 +104,25 @@ do "pode mandar".
   voltar ao gancho.
 - **Volume:** no máximo 20 a 30 abordagens novas por dia por pessoa, uma a uma, adaptadas e espalhadas no
   dia. Disparo em massa derruba o número.
-- **Guia de consulta (privado, no Drive):** "Guia de abordagem - Cofre resumido (uso interno)",
-  id `1jMDRiXjYCUx8s_MgWk2XCN-lHyTZgekLvdaa2IBBUT4`
-  (https://docs.google.com/document/d/1jMDRiXjYCUx8s_MgWk2XCN-lHyTZgekLvdaa2IBBUT4/edit), na pasta
-  01 - Leads & Prospecção. Ler com Google Drive `read_file_content` só quando precisar, e só a seção
-  necessária: 0 atalhos · 1 regras · 2 crivo de 5 pontos · 3 nosso padrão · 4 as peças por código
-  (WA/FU/GK/DM/EM/OBJ/AU) · 5 anti-vácuo · 6 qual peça para cada resposta · 7 escolher nicho ·
-  8 rota dos 100 nichos (1ª mensagem, follow-up, objeção provável, o que vender primeiro, sinal de quente).
-  Consultar sempre que a lista tiver um nicho novo (fora de tattoo/piercing), o lead der uma objeção que
-  não está acima ou cair em secretária/bot. Se o guia e este arquivo divergirem, vale este arquivo.
-  Nunca copiar o conteúdo do guia para o repositório (é público).
+- **Guia de abordagem (base obrigatória de toda mensagem):** "Guia de abordagem - Cofre resumido (uso
+  interno)", id `1jMDRiXjYCUx8s_MgWk2XCN-lHyTZgekLvdaa2IBBUT4`
+  (https://docs.google.com/document/d/1jMDRiXjYCUx8s_MgWk2XCN-lHyTZgekLvdaa2IBBUT4/edit), pasta
+  01 - Leads & Prospecção. Decisão do Isaac em 02/12: as mensagens são feitas **a partir do guia**, não só
+  com ele de consulta.
+  1. **Ler o guia inteiro** (Google Drive `read_file_content`) uma vez por conversa, antes da primeira
+     mensagem sugerida ou do relatório do dia, e reler se a conversa for resumida e o conteúdo sumir.
+     Seções: 0 atalhos · 1 regras · 2 crivo · 3 nosso padrão · 4 as peças por código (WA/FU/GK/DM/EM/OBJ/AU)
+     · 5 anti-vácuo · 6 qual peça para cada resposta · 7 escolher nicho · 8 rota dos 100 nichos.
+  2. **Toda mensagem sugerida parte de uma peça do guia:** 1ª abordagem pela rota do nicho (seção 8, ou
+     seção 3 para tattoo/piercing), follow-up pela sequência da seção 5 seguindo o código anotado nas Notas,
+     resposta do lead pela seção 6. Adaptar os campos com dados reais do lead, sem mudar a estrutura da peça.
+  3. **Mostrar o código** junto com a sugestão (ex.: "WA-10, 2 balões") e passar no crivo de 5 pontos
+     (seção 2) antes de entregar.
+  4. **Ao registrar o envio**, anotar o código nas Notas do CRM.
+  5. **Onde o guia e este arquivo divergem, vale este arquivo** (e o guia já traz essas exceções na seção
+     3): nome e o que faz no 1º balão; preço só na página de proposta; prova social só com cliente real.
+  O guia fica no Drive, e não no repositório, só porque o repositório é público e o material é pago e de
+  uso da equipe. Nunca copiar o conteúdo do guia para o repositório.
 
 ### Proposta de site (padrão aprovado pelo Isaac em 24/11; vale para Isaac, Gouveia e Igor)
 Exemplo pronto: https://novatekig-01.github.io/igmlabs/demos/lk-piercer-proposta/ (`demos/lk-piercer-proposta/index.html`).
