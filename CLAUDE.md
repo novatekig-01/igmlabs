@@ -61,8 +61,11 @@ do "pode mandar".
 - **Formato:** 2 a 3 balões curtos (1 a 2 frases cada), que cabem numa tela de celular, separados para a
   pessoa copiar e mandar um por vez. **Uma pergunta só**, no último balão. Tom de conversa ("tudo bem?",
   "pra", "você"). Sem lista, sem "prezado", sem travessão, sem emoji decorativo (no máximo 1).
-- **Quem eu sou, logo no 1º balão:** nome e o que a pessoa faz ("faço site pra estúdio de tattoo"). Se não
-  ficar claro, o lead acha que é cliente pedindo orçamento (aconteceu com o Lucas, 30/11).
+- **Ordem dos balões (Isaac, 03/12):** balão 1 = o **elogio** específico a um trabalho real e verificável do
+  lead; balão 2 = a **apresentação** (nome e o que faz, ex.: "Aqui é o Isaac, faço site pra tatuador") junto
+  com a observação e a pergunta. Sem "de Brasília" nem cidade na apresentação. A apresentação não pode
+  faltar: sem ela o lead acha que é cliente pedindo orçamento (Lucas, 30/11). Se estranhar, esclarecer em
+  uma frase.
 - **Gancho real e conferível:** um elogio específico (um trabalho, um estilo) e/ou uma observação concreta
   que o lead consiga checar em 30 segundos (o link da bio não abre, no Google só aparece o Instagram, o
   site atual não carrega). Só dizer "procurei no Google e não achei" se a pessoa realmente procurou.
@@ -71,9 +74,11 @@ do "pode mandar".
   pedido já pronto no WhatsApp), nunca "faço com tal tecnologia".
 - **Pedir permissão antes do link:** o último balão pergunta algo como "posso te mandar o link?". O link do
   site de demonstração vai num balão curto **depois** do "pode", sem nada de pitch junto.
-- **Exemplo de abertura** (2 balões): "Oi, tudo bem? Aqui é o Nome, de Brasília, faço site pra [tipo de
-  negócio]. Vi o trabalho de vocês e montei uma prévia de como o [Negócio] poderia aparecer pra quem
-  procura [serviço] aqui." / "Posso te mandar o link?"
+- **Exemplo de abertura** (tatuagem, DM-01, 2 balões): "Oi, Fulano, tudo bem? Vi o seu perfil e o
+  [trabalho específico] ficou impressionante, principalmente [detalhe]." / "Aqui é o Isaac, faço site pra
+  tatuador. Reparei uma coisa no link de orçamento da sua bio. Posso te falar?"
+  Com prévia pronta (WA-10): balão 1 o elogio; balão 2 "Aqui é o Nome, faço site pra [tipo de negócio].
+  Montei uma prévia de como o [Negócio] poderia aparecer pra quem procura [serviço]. Posso te mandar o link?"
 - **Follow-up (sempre com ângulo novo, nunca "conseguiu ver?"):** referência de cadência: dia 2 um lembrete
   suave que dá a saída ("se não fizer sentido, me diz um 'não rolou' que eu paro de incomodar"); dia 5 um
   ângulo novo (um problema típico do tipo de negócio, só o que a pessoa de fato observou); dia 9 um resumo
@@ -120,7 +125,7 @@ do "pode mandar".
      (seção 2) antes de entregar.
   4. **Ao registrar o envio**, anotar o código nas Notas do CRM.
   5. **Onde o guia e este arquivo divergem, vale este arquivo** (e o guia já traz essas exceções na seção
-     3): nome e o que faz no 1º balão; preço só na página de proposta; prova social só com cliente real.
+     3): elogio no balão 1 e apresentação (nome e o que faz) no balão 2; preço só na página de proposta; prova social só com cliente real.
   O guia fica no Drive, e não no repositório, só porque o repositório é público e o material é pago e de
   uso da equipe. Nunca copiar o conteúdo do guia para o repositório.
 
