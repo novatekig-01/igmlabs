@@ -128,6 +128,28 @@ do "pode mandar".
      3): elogio no balão 1 e apresentação (nome e o que faz) no balão 2; preço só na página de proposta; prova social só com cliente real.
   O guia fica no Drive, e não no repositório, só porque o repositório é público e o material é pago e de
   uso da equipe. Nunca copiar o conteúdo do guia para o repositório.
+- **Guia de nichos regulados (saúde/estética, advocacia, imóveis):** "Guia de nichos regulados - Kit
+  Vertical resumido (uso interno)", id `1kBkBDkTL43xJhvAONahVqVw8ueGI-lG5zAWad-ocpkA`
+  (https://docs.google.com/document/d/1kBkBDkTL43xJhvAONahVqVw8ueGI-lG5zAWad-ocpkA/edit), mesma pasta do
+  Cofre. Adicionado em 03/12 a pedido do Isaac. Vale junto com o Cofre, nunca no lugar dele.
+  1. **Quando ler:** sempre que o lead for clínica, consultório ou profissional de saúde/estética (dentista,
+     médico, fisio, nutri, psicólogo, harmonização, estética, micropigmentação paramédica), advogado/escritório
+     ou corretor/imobiliária. Ler inteiro antes da primeira mensagem, do site de demonstração ou da proposta
+     desse lead (uma vez por conversa; reler se a conversa for resumida).
+  2. **Compliance é obrigatório no site, na proposta e na mensagem:** CFM 2.336/2023 e CFO-196/2019 (sem
+     promessa de resultado, sem "o melhor", só preço de consulta, registro CRM/CRO no rodapé); Provimento
+     205/2021 da OAB (só presença informativa, nunca valor de honorário, promessa, caso concreto ou
+     superlativo; OAB de cada advogado e a linha do Provimento no rodapé); COFECI/CRECI (CRECI no topo e no
+     rodapé, imóvel só com autorização escrita). Registro profissional que não estiver em fonte pública
+     fica "[a confirmar]", nunca inventado.
+  3. **Usar do guia:** os 6 sinais do nicho para o gancho do balão 2, quem decide e o melhor horário, a
+     cadência de follow-up do nicho, as objeções (códigos CL-, AD-, IM-), a anatomia e o design do site de
+     demonstração, a conta do custo do problema e o método com nome na página de proposta, e o briefing de
+     12 perguntas no dia do sim. Anotar o código usado nas Notas do CRM.
+  4. **Não muda:** o formato das mensagens (2 a 3 balões, elogio no 1, apresentação no 2, link só depois
+     do "pode"), o preço (definido por quem atende; as faixas do kit são só referência de mercado) e as
+     condições padrão da proposta. O que o kit propõe diferente (demo só em chamada de vídeo, garantia de
+     20%, sinal de 50%) não vale sem decisão do Isaac; a seção 1 do guia lista essas diferenças.
 
 ### Proposta de site (padrão aprovado pelo Isaac em 24/11; vale para Isaac, Gouveia e Igor)
 Modelo: `demos/modelo-proposta/index.html` (sem dados de cliente; trocar os [campos] e apontar o iframe para `../<pasta-do-lead>/`).
