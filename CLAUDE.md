@@ -130,7 +130,7 @@ do "pode mandar".
   uso da equipe. Nunca copiar o conteúdo do guia para o repositório.
 
 ### Proposta de site (padrão aprovado pelo Isaac em 24/11; vale para Isaac, Gouveia e Igor)
-Exemplo pronto: https://novatekig-01.github.io/igmlabs/demos/lk-piercer-proposta/ (`demos/lk-piercer-proposta/index.html`).
+Modelo: `demos/modelo-proposta/index.html` (sem dados de cliente; trocar os [campos] e apontar o iframe para `../<pasta-do-lead>/`).
 - **Onde fica:** `demos/<pasta-do-lead>-proposta/index.html` no branch de trabalho (GitHub Pages), com
   `<meta name="robots" content="noindex,nofollow">`.
 - **Preço nunca na prévia do link:** o preço não pode estar no `<title>`, `<meta name="description">`,
