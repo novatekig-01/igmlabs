@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Lavajato MK7 · Lago Sul · Brasília</title>
+<meta name="description" content="Lavajato MK7, no Lago Sul, em Brasília. Monte sua lavagem e mande o pedido pronto pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0b1320;--ink2:#111c2e;--card:#14233a;--line:#233553;
+  --txt:#eaf2fb;--mut:#9db0c8;--aqua:#27d3f5;--aqua2:#0fb4d6;--foam:#f4fbff;--lime:#c6ff3d;
+  --r:20px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+svg{display:block}
+.wrap{width:min(1120px,100%);margin:0 auto;padding:0 24px}
+.bc{font-family:"Barlow Condensed",Impact,sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.01em}
+.kicker{color:var(--aqua);font-weight:700;font-size:13px;letter-spacing:.22em;text-transform:uppercase}
+h2.bc{font-size:clamp(40px,6vw,68px);line-height:.95;margin:10px 0 14px}
+.lead{color:var(--mut);font-size:18px;max-width:580px}
+section{padding:92px 0}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:700;border:0;cursor:pointer;transition:transform .2s,background .2s}
+.btn svg{width:20px;height:20px}
+.btn-aqua{background:var(--aqua);color:#04202a}
+.btn-aqua:hover{background:#5be3fb;transform:translateY(-2px)}
+.btn-line{border:2px solid var(--line);color:var(--txt);background:transparent}
+.btn-line:hover{border-color:var(--aqua);color:var(--aqua)}
+
+.nav{position:sticky;top:0;z-index:50;background:rgba(11,19,32,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.logo{display:flex;align-items:center;gap:12px;line-height:1}
+.logo svg{width:42px;height:42px}
+.logo b{font-size:28px}
+.logo small{display:block;color:var(--mut);font:600 11px Inter;letter-spacing:.18em;text-transform:uppercase;margin-top:3px}
+.links{display:flex;gap:26px;font-weight:500;color:var(--mut)}
+.links a:hover{color:var(--aqua)}
+.nav .btn{padding:10px 18px;font-size:14px}
+
+.hero{position:relative;overflow:hidden;padding:78px 0 0;background:radial-gradient(900px 420px at 80% 10%,rgba(39,211,245,.2),transparent 70%),linear-gradient(180deg,#0e1a2e,var(--ink))}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(56px,9vw,128px);line-height:.88;margin:14px 0 18px}
+.hero h1 em{font-style:normal;color:var(--aqua)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.rating{display:inline-flex;align-items:center;gap:10px;margin-top:26px;padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:rgba(20,35,58,.7);font-weight:600}
+.rating span{color:var(--lime)}
+.carart{width:100%;height:auto}
+.bubble{position:absolute;border-radius:50%;border:2px solid rgba(39,211,245,.45);background:rgba(39,211,245,.07);animation:up 9s linear infinite}
+@keyframes up{from{transform:translateY(60px);opacity:0}20%{opacity:1}to{transform:translateY(-420px);opacity:0}}
+.wave{display:block;width:100%;height:90px;margin-top:40px}
+@media (prefers-reduced-motion:reduce){.bubble{animation:none;opacity:.5}}
+
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.stp{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.stp b{display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:var(--aqua);color:#04202a;font-size:26px;margin-bottom:16px}
+.stp h3{font-size:30px;line-height:1;margin-bottom:8px}
+.stp p{color:var(--mut)}
+
+.build{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:28px;display:grid;gap:20px}
+.panel h4{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--aqua);margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{padding:10px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--ink2);font-size:14px;font-weight:600;cursor:pointer;transition:.15s}
+.chips button:hover{border-color:var(--aqua)}
+.chips button[aria-pressed="true"]{background:var(--aqua);border-color:var(--aqua);color:#04202a}
+.panel label{font-size:13px;font-weight:600;color:var(--mut);display:grid;gap:6px}
+.panel input,.panel select{width:100%;padding:13px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--ink2)}
+.panel input:focus,.panel select:focus{outline:none;border-color:var(--aqua)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.panel .btn{justify-content:center;width:100%}
+.note{font-size:13px;color:var(--mut);border-left:3px solid var(--lime);padding-left:12px}
+.sum{background:var(--ink2);border:1px dashed var(--line);border-radius:14px;padding:14px 16px;font-size:14px;color:var(--mut)}
+.sum strong{color:var(--txt)}
+
+.local{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:38px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.box dl{display:grid;gap:18px}
+.box dt{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--aqua)}
+.box dd{font-size:18px;font-weight:500}
+.box dd a{border-bottom:2px solid var(--lime)}
+.map{border-radius:var(--r);border:1px solid var(--line);background:radial-gradient(circle at 50% 40%,#1b3a5c,var(--ink2) 72%);display:grid;place-items:center;text-align:center;padding:28px;min-height:250px}
+.map .pin{width:58px;height:58px;border-radius:50%;background:var(--aqua);color:#04202a;display:grid;place-items:center;margin:0 auto 14px;box-shadow:0 0 0 12px rgba(39,211,245,.16)}
+.map .pin svg{width:26px;height:26px}
+.map span{color:var(--mut)}
+
+footer{background:#070d17;color:var(--mut);padding:30px 0;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:45;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 28px -8px rgba(37,211,102,.6)}
+.wa-float svg{width:30px;height:30px;color:#fff}
+
+@media (max-width:900px){
+  .hero .wrap,.build,.local,.steps{grid-template-columns:1fr}
+  .links{display:none}
+  .hero{padding-top:56px}
+  .carart{max-width:520px;margin:0 auto}
+}
+@media (max-width:560px){
+  .wrap{padding:0 16px}
+  section{padding:68px 0}
+  .nav .btn span{display:none}
+  .two{grid-template-columns:1fr}
+  .panel{padding:20px}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#topo">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#27d3f5"/><path d="M24 8c5 7 10 11.5 10 17a10 10 0 0 1-20 0c0-5.500 5-10 10-17Z" fill="#0b1320"/><path d="M19 27c1 3 3 4.500 6 4.500" stroke="#27d3f5" stroke-width="2.500" stroke-linecap="round" fill="none"/></svg>
+      <div><b class="bc">Lavajato MK7</b><small>Lago Sul · Brasília</small></div>
+    </a>
+    <nav class="links">
+      <a href="#como">Como funciona</a>
+      <a href="#pedido">Monte sua lavagem</a>
+      <a href="#local">Onde fica</a>
+    </nav>
+    <a class="btn btn-aqua" href="https://wa.me/5561981401335" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+      <span>Chamar</span>
+    </a>
+  </div>
+</header>
+
+<main id="topo">
+<section class="hero">
+  <i class="bubble" style="left:6%;bottom:60px;width:34px;height:34px"></i>
+  <i class="bubble" style="left:46%;bottom:30px;width:20px;height:20px;animation-delay:-3s"></i>
+  <i class="bubble" style="left:88%;bottom:80px;width:44px;height:44px;animation-delay:-6s"></i>
+  <div class="wrap">
+    <div>
+      <span class="kicker">Lava-rápido · Lago Sul</span>
+      <h1 class="bc">Seu carro <em>brilhando.</em><br>Pedido em 1 minuto.</h1>
+      <p class="lead">Escolha o tipo de lavagem, o dia e o período. O pedido chega pronto no WhatsApp do Lavajato MK7.</p>
+      <div class="cta">
+        <a class="btn btn-aqua" href="#pedido">Montar minha lavagem</a>
+        <a class="btn btn-line" href="#local">Onde fica</a>
+      </div>
+      <div class="rating"><span>★ 4,8</span> no Google · 28 avaliações</div>
+    </div>
+    <svg class="carart" viewBox="0 0 520 300" aria-hidden="true">
+      <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#27d3f5"/><stop offset="1" stop-color="#0a7f9c"/></linearGradient></defs>
+      <ellipse cx="260" cy="262" rx="215" ry="16" fill="#000" opacity=".35"/>
+      <path d="M40 200c0-26 10-40 34-46l50-12 38-42c8-9 18-14 32-14h78c14 0 25 5 34 14l36 40 54 12c28 6 40 20 40 48v22c0 8-6 14-14 14H54c-8 0-14-6-14-14v-22Z" fill="url(#g)"/>
+      <path d="M170 136l30-30c5-5 11-7 18-7h74c7 0 13 2 18 7l32 32Z" fill="#0b1320" opacity=".82"/>
+      <path d="M255 99v38" stroke="#27d3f5" stroke-width="5"/>
+      <circle cx="132" cy="232" r="30" fill="#0b1320"/><circle cx="132" cy="232" r="14" fill="#9db0c8"/>
+      <circle cx="396" cy="232" r="30" fill="#0b1320"/><circle cx="396" cy="232" r="14" fill="#9db0c8"/>
+      <path d="M64 188h28" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".85"/>
+      <path d="M440 190h20" stroke="#c6ff3d" stroke-width="8" stroke-linecap="round"/>
+      <g fill="none" stroke="#f4fbff" stroke-width="3" stroke-linecap="round" opacity=".9"><path d="M210 40l10 10M245 28l6 14M290 36l-8 14M330 52l-12 8"/></g>
+      <circle cx="108" cy="70" r="12" fill="none" stroke="#27d3f5" stroke-width="3"/><circle cx="430" cy="96" r="18" fill="none" stroke="#27d3f5" stroke-width="3"/><circle cx="470" cy="50" r="8" fill="none" stroke="#c6ff3d" stroke-width="3"/>
+    </svg>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50c120-40 240-40 360 0s240 40 360 0 240-40 360 0 240 40 360 0V90H0Z" fill="#0b1320"/><path d="M0 62c120-30 240-30 360 0s240 30 360 0 240-30 360 0 240 30 360 0" fill="none" stroke="#27d3f5" stroke-width="3" opacity=".6"/></svg>
+</section>
+
+<section id="como" style="padding-top:40px">
+  <div class="wrap">
+    <span class="kicker">Como funciona</span>
+    <h2 class="bc">Pedir é simples</h2>
+    <p class="lead">Sem ligação, sem ficar explicando tudo por mensagem. Você escolhe e o MK7 já recebe o pedido organizado.</p>
+    <div class="steps">
+      <div class="stp"><b class="bc">1</b><h3 class="bc">Monte a lavagem</h3><p>Tipo de veículo, serviço, dia e período.</p></div>
+      <div class="stp"><b class="bc">2</b><h3 class="bc">Envie pelo WhatsApp</h3><p>A mensagem sai pronta, com tudo o que o lavajato precisa saber.</p></div>
+      <div class="stp"><b class="bc">3</b><h3 class="bc">Confirme e pronto</h3><p>O MK7 responde com horário e valor. Seu carro volta brilhando.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="pedido" style="background:var(--ink2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap build">
+    <div>
+      <span class="kicker">Monte sua lavagem</span>
+      <h2 class="bc">Escolha e envie</h2>
+      <p class="lead">O pedido vai montado para o WhatsApp do Lavajato MK7. Quem confirma horário e valor é o próprio MK7.</p>
+      <p class="note" style="margin-top:22px">Exemplo de como o site funciona: os serviços listados são ilustrativos. No site definitivo entram os serviços e os valores reais do Lavajato MK7.</p>
+    </div>
+    <form class="panel" id="f">
+      <div><h4>Veículo</h4><div class="chips" id="veic"></div></div>
+      <div><h4>Serviço</h4><div class="chips" id="serv"></div></div>
+      <div class="two">
+        <label>Dia
+          <select id="dia"><option>Hoje</option><option>Amanhã</option><option>Outro dia (combino no WhatsApp)</option></select>
+        </label>
+        <label>Período
+          <select id="per"><option>Manhã</option><option>Tarde</option><option>Qualquer horário</option></select>
+        </label>
+      </div>
+      <div class="two">
+        <label>Seu nome<input id="nome" required placeholder="Como te chamamos?" autocomplete="name"></label>
+        <label>Modelo do carro<input id="mod" placeholder="Ex.: Corolla preto"></label>
+      </div>
+      <div class="sum" id="sum"></div>
+      <button class="btn btn-aqua" type="submit">Enviar pedido pelo WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<section id="local">
+  <div class="wrap">
+    <span class="kicker">Onde fica</span>
+    <h2 class="bc">No Lago Sul</h2>
+    <div class="local">
+      <div class="box"><dl>
+        <div><dt>WhatsApp</dt><dd><a href="https://wa.me/5561981401335" target="_blank" rel="noopener">(61) 98140-1335</a></dd></div>
+        <div><dt>Região</dt><dd>Lago Sul · Brasília, DF</dd></div>
+        <div><dt>Avaliação</dt><dd>4,8 ★ no Google (28 avaliações)</dd></div>
+        <div><dt>Horários</dt><dd>Combine pelo WhatsApp</dd></div>
+      </dl></div>
+      <a class="map" href="https://www.google.com/maps/place/?q=place_id:ChIJ7aoG8PUlWpMRpq5860OxQA4" target="_blank" rel="noopener">
+        <div><div class="pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.500 7-12a7 7 0 0 0-14 0c0 5.500 7 12 7 12Z"/><circle cx="12" cy="10" r="2.500"/></svg></div><strong>Ver no Google Maps</strong><br><span>Abrir a localização</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© Lavajato MK7 · Lago Sul · Brasília</span><span>Feito pela NovaTech</span></div></footer>
+
+<a class="wa-float" href="https://wa.me/5561981401335" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+</a>
+
+<script>
+const VEIC=["Carro pequeno","Sedã","SUV / picape","Moto"];
+const SERV=["Lavagem simples","Lavagem completa","Higienização interna","Polimento","Cristalização"];
+let veic="Carro pequeno";const serv=new Set(["Lavagem simples"]);
+const $=id=>document.getElementById(id);
+function chips(box,list,isMulti){
+  list.forEach(t=>{
+    const b=document.createElement("button");b.type="button";b.textContent=t;
+    const on=()=>isMulti?serv.has(t):veic===t;
+    b.setAttribute("aria-pressed",on());
+    b.onclick=()=>{
+      if(isMulti){serv.has(t)?serv.delete(t):serv.add(t);}else{veic=t;}
+      [...box.children].forEach((c,i)=>c.setAttribute("aria-pressed",isMulti?serv.has(list[i]):veic===list[i]));
+      resume();
+    };
+    box.appendChild(b);
+  });
+}
+function resume(){
+  const s=[...serv].join(", ")||"nenhum serviço escolhido";
+  $("sum").innerHTML="<strong>Seu pedido:</strong> "+veic+" · "+s+" · "+$("dia").value.toLowerCase()+", "+$("per").value.toLowerCase();
+}
+chips($("veic"),VEIC,false);chips($("serv"),SERV,true);
+$("dia").onchange=$("per").onchange=resume;resume();
+$("f").addEventListener("submit",e=>{
+  e.preventDefault();
+  if(!serv.size){alert("Escolha pelo menos um serviço.");return;}
+  let m="Olá, Lavajato MK7! Aqui é "+$("nome").value.trim()+" e vim pelo site. Quero agendar uma lavagem.";
+  m+="\nVeículo: "+veic;
+  const mod=$("mod").value.trim();if(mod)m+=" ("+mod+")";
+  m+="\nServiço: "+[...serv].join(", ");
+  m+="\nDia: "+$("dia").value+" · Período: "+$("per").value;
+  m+="\nPode me passar o valor e o horário disponível?";
+  window.open("https://wa.me/5561981401335?text="+encodeURIComponent(m),"_blank","noopener");
+});
+</script>
+</body>
+</html>
