@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Choff Tattoo · Tatuador em Brasília</title>
+<meta name="description" content="Choff Tattoo: artes autorais e suminagashi na Asa Sul, em Brasília. Monte seu pedido de orçamento e envie pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0912;--bg2:#13101d;--card:#171326;--line:#2a2340;
+  --txt:#efeaf7;--mut:#a69cc0;--mag:#e0399f;--mag2:#c42a88;--vio:#8c4df0;--ice:#7fd4f2;
+  --r:20px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+svg{display:block}
+.wrap{width:min(1120px,100%);margin:0 auto;padding:0 24px}
+.cg{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;letter-spacing:-.01em;line-height:1}
+.kicker{color:var(--mag);font-weight:700;font-size:12px;letter-spacing:.24em;text-transform:uppercase}
+h2.cg{font-size:clamp(40px,6vw,68px);margin:10px 0 14px}
+.lead{color:var(--mut);font-size:18px;max-width:600px}
+section{padding:92px 0}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:700;border:0;cursor:pointer;transition:transform .2s,background .2s}
+.btn svg{width:20px;height:20px}
+.btn-mag{background:linear-gradient(135deg,var(--mag),var(--vio));color:#fff;box-shadow:0 14px 34px -14px var(--mag)}
+.btn-mag:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.btn-line{border:1.5px solid var(--line);color:var(--txt);background:transparent}
+.btn-line:hover{border-color:var(--mag);color:var(--mag)}
+
+.nav{position:sticky;top:0;z-index:50;background:rgba(11,9,18,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.logo{display:flex;align-items:center;gap:12px;line-height:1}
+.logo svg{width:40px;height:40px}
+.logo b{font-size:30px}
+.logo small{display:block;color:var(--mut);font:600 10px Inter;letter-spacing:.2em;text-transform:uppercase;margin-top:3px}
+.links{display:flex;gap:26px;font-weight:500;color:var(--mut)}
+.links a:hover{color:var(--mag)}
+.nav .btn{padding:10px 18px;font-size:14px}
+
+.hero{position:relative;overflow:hidden;padding:84px 0 70px;background:radial-gradient(800px 420px at 85% 0%,rgba(140,77,240,.28),transparent 70%),radial-gradient(700px 400px at 0% 100%,rgba(224,57,159,.2),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:rgba(23,19,38,.7);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:600;color:var(--ice)}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--mag)}
+.hero h1{font-size:clamp(54px,9vw,116px);margin:18px 0}
+.hero h1 em{font-style:italic;color:var(--mag)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.flash{background:#f2eefb;border-radius:26px;padding:26px;max-width:380px;margin-left:auto;box-shadow:0 30px 70px -30px rgba(140,77,240,.7);position:relative}
+.flash::before{content:"DISPONÍVEL";position:absolute;top:16px;left:16px;font:700 11px Inter;letter-spacing:.18em;color:#fff;background:var(--vio);padding:5px 12px;border-radius:999px}
+.flash svg{width:100%;height:auto;margin-top:18px}
+.flash p{margin-top:8px;font-size:12px;color:#5d5278;text-align:center}
+
+.arts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:38px}
+.art{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px;display:grid;gap:12px}
+.art .ph{aspect-ratio:3/4;border-radius:14px;background:linear-gradient(160deg,#241a3d,#12101c);display:grid;place-items:center;overflow:hidden}
+.art .ph svg{width:62%;height:auto}
+.art h3{font-family:"Cormorant Garamond";font-size:24px;font-style:italic;line-height:1}
+.art p{color:var(--mut);font-size:14px}
+.tag{margin-top:22px;font-size:13px;color:var(--mut)}
+
+.build{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start;background:var(--bg2);border:1px solid var(--line);border-radius:34px;padding:54px}
+.note{margin-top:22px;font-size:13px;color:var(--mut);border-left:3px solid var(--mag);padding-left:12px}
+.steps{display:grid;gap:14px;margin-top:26px}
+.st{display:flex;gap:14px;align-items:flex-start}
+.st b{flex:none;width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--mag),var(--vio));display:grid;place-items:center;font-family:"Cormorant Garamond";font-size:20px}
+.st span{color:var(--mut)}
+.st strong{display:block;color:var(--txt)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px;display:grid;gap:18px}
+.panel h4{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--mag);margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{padding:10px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);font-size:14px;font-weight:600;cursor:pointer;transition:.15s}
+.chips button:hover{border-color:var(--mag)}
+.chips button[aria-pressed="true"]{background:var(--mag);border-color:var(--mag);color:#fff}
+.panel label{font-size:13px;font-weight:600;color:var(--mut);display:grid;gap:6px}
+.panel input,.panel select,.panel textarea{width:100%;padding:13px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg)}
+.panel input:focus,.panel select:focus,.panel textarea:focus{outline:none;border-color:var(--mag)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.panel .btn{justify-content:center;width:100%}
+
+.local{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:38px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.box dl{display:grid;gap:18px}
+.box dt{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--mag)}
+.box dd{font-size:18px;font-weight:500}
+.box dd a{border-bottom:2px solid var(--vio)}
+.map{border-radius:var(--r);border:1px solid var(--line);background:radial-gradient(circle at 50% 40%,#2c1d4b,var(--bg2) 72%);display:grid;place-items:center;text-align:center;padding:28px;min-height:240px}
+.map .pin{width:58px;height:58px;border-radius:50%;background:linear-gradient(135deg,var(--mag),var(--vio));color:#fff;display:grid;place-items:center;margin:0 auto 14px;box-shadow:0 0 0 12px rgba(224,57,159,.16)}
+.map .pin svg{width:26px;height:26px}
+.map span{color:var(--mut)}
+
+footer{background:#07060c;color:var(--mut);padding:30px 0;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:45;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 28px -8px rgba(37,211,102,.6)}
+.wa-float svg{width:30px;height:30px;color:#fff}
+
+@media (max-width:900px){
+  .hero .wrap,.build,.local{grid-template-columns:1fr}
+  .arts{grid-template-columns:repeat(2,1fr)}
+  .links{display:none}
+  .build{padding:30px 20px}
+  .flash{margin:0 auto}
+}
+@media (max-width:560px){
+  .wrap{padding:0 16px}
+  section{padding:66px 0}
+  .nav .btn span{display:none}
+  .two{grid-template-columns:1fr}
+  .arts{grid-template-columns:1fr 1fr;gap:12px}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#topo">
+      <svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#171326" stroke="#2a2340"/><path d="M20 7l4.500 9 9.500 1.400-7 6.600 1.800 9.700L20 29.200l-8.800 4.500L13 24l-7-6.600 9.500-1.400L20 7Z" fill="none" stroke="#e0399f" stroke-width="2" stroke-linejoin="round"/><circle cx="20" cy="20" r="3" fill="#8c4df0"/></svg>
+      <div><b class="cg">Choff Tattoo</b><small>Tatuador · Asa Sul</small></div>
+    </a>
+    <nav class="links">
+      <a href="#artes">Artes</a>
+      <a href="#orcamento">Orçamento</a>
+      <a href="#local">Contato</a>
+    </nav>
+    <a class="btn btn-mag" href="https://wa.me/5561996016862" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+      <span>Orçamento</span>
+    </a>
+  </div>
+</header>
+
+<main id="topo">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="chip"><i></i>Tatuador · Asa Sul · Brasília</span>
+      <h1 class="cg">Artes <em>autorais</em> na sua pele.</h1>
+      <p class="lead">Especialista em suminagashi, com desenhos exclusivos. Escolha o que quer e mande o pedido de orçamento pronto no WhatsApp.</p>
+      <div class="cta">
+        <a class="btn btn-mag" href="#orcamento">Pedir orçamento</a>
+        <a class="btn btn-line" href="https://www.instagram.com/chofftattoo/" target="_blank" rel="noopener">@chofftattoo</a>
+      </div>
+    </div>
+    <div class="flash" role="img" aria-label="Ilustração de um desenho de espada, exemplo de arte disponível">
+      <svg viewBox="0 0 220 340" fill="none">
+        <path d="M110 12c8 30 8 70 0 150-8-80-8-120 0-150Z" fill="#e0399f" opacity=".85"/>
+        <path d="M110 12v150" stroke="#6b2a8f" stroke-width="2"/>
+        <rect x="76" y="162" width="68" height="10" rx="5" fill="#8c4df0"/>
+        <path d="M110 172v70" stroke="#2a2340" stroke-width="8" stroke-linecap="round"/>
+        <circle cx="110" cy="256" r="12" fill="#8c4df0"/>
+        <path d="M70 120c-30 10-40 40-20 60s10 40 30 50M150 90c30 6 44 40 22 64s-6 52-34 66" stroke="#171326" stroke-width="5" stroke-linecap="round" fill="none"/>
+        <circle cx="52" cy="190" r="4" fill="#171326"/><circle cx="170" cy="130" r="5" fill="#171326"/><circle cx="60" cy="90" r="3" fill="#171326"/>
+      </svg>
+      <p>Ilustração de exemplo. Os desenhos reais do Choff entram no site definitivo.</p>
+    </div>
+  </div>
+</section>
+
+<section id="artes" style="padding-top:30px">
+  <div class="wrap">
+    <span class="kicker">Artes</span>
+    <h2 class="cg">Do jeito que está no perfil</h2>
+    <p class="lead">Desenhos autorais e exclusivos, flashes disponíveis e trabalhos cicatrizados. Aqui entram as peças que o Choff autorizar.</p>
+    <div class="arts">
+      <article class="art"><div class="ph"><svg viewBox="0 0 100 120" fill="none" stroke="#7fd4f2" stroke-width="3" stroke-linecap="round"><path d="M30 20c20-8 30 10 20 28s-6 26 12 34M40 90c14 6 26 0 30-14" /><circle cx="64" cy="28" r="6" stroke="#e0399f"/></svg></div><h3>Autorais exclusivas</h3><p>Desenhos feitos só pelo Choff, sem repetir.</p></article>
+      <article class="art"><div class="ph"><svg viewBox="0 0 100 120" fill="none" stroke="#e0399f" stroke-width="3" stroke-linecap="round"><path d="M10 70c20-30 30 20 50-10s20-30 30-10M10 90c20-20 30 16 50-6s20-20 30-4"/></svg></div><h3>Suminagashi</h3><p>A técnica das ondas de tinta, especialidade da casa.</p></article>
+      <article class="art"><div class="ph"><svg viewBox="0 0 100 120" fill="none" stroke="#8c4df0" stroke-width="3" stroke-linecap="round"><path d="M50 14v58M36 30l14 12 14-12M30 72h40M40 72v20h20V72"/></svg></div><h3>Disponíveis</h3><p>Flashes prontos para tatuar, com tamanho definido.</p></article>
+      <article class="art"><div class="ph"><svg viewBox="0 0 100 120" fill="none" stroke="#a69cc0" stroke-width="3" stroke-linecap="round"><path d="M20 90c10-40 20-60 30-60s20 20 30 60M30 90h40"/><path d="M50 30v-10" stroke="#e0399f"/></svg></div><h3>Cicatrizadas</h3><p>Como o trabalho fica depois de curado.</p></article>
+    </div>
+    <p class="tag">Ilustrações de exemplo no lugar das fotos. Nenhum trabalho do Choff é usado sem autorização.</p>
+  </div>
+</section>
+
+<section id="orcamento" style="padding-top:20px">
+  <div class="wrap">
+    <div class="build">
+      <div>
+        <span class="kicker">Orçamento</span>
+        <h2 class="cg">Um pedido só, pronto no WhatsApp</h2>
+        <p class="lead">Em vez de ir por DM, chamar no WhatsApp e explicar tudo de novo, o cliente preenche aqui e a mensagem chega organizada.</p>
+        <div class="steps">
+          <div class="st"><b>1</b><div><strong>Você escolhe</strong><span>O tipo de arte, o local e o tamanho.</span></div></div>
+          <div class="st"><b>2</b><div><strong>Chega pronto</strong><span>Tudo no WhatsApp do Choff, sem perguntas repetidas.</span></div></div>
+          <div class="st"><b>3</b><div><strong>Ele responde</strong><span>Com valor, horário e o próximo passo.</span></div></div>
+        </div>
+        <p class="note">Exemplo de como o site funciona. As opções e a conversa final serão do jeito do Choff.</p>
+      </div>
+      <form class="panel" id="f">
+        <div><h4>O que você quer</h4><div class="chips" id="tipo"></div></div>
+        <div class="two">
+          <label>Local do corpo
+            <select id="local"><option>Braço</option><option>Antebraço</option><option>Perna</option><option>Panturrilha</option><option>Costas</option><option>Peito</option><option>Costela</option><option>Outro</option></select>
+          </label>
+          <label>Tamanho aproximado
+            <select id="tam"><option>Pequeno (até 10 cm)</option><option>Médio (10 a 20 cm)</option><option>Grande (20 cm ou mais)</option><option>Ainda não sei</option></select>
+          </label>
+        </div>
+        <label>Sua ideia ou referência<textarea id="ideia" rows="3" placeholder="Conte em poucas palavras o que você imagina"></textarea></label>
+        <label>Seu nome<input id="nome" required placeholder="Como te chamamos?" autocomplete="name"></label>
+        <button class="btn btn-mag" type="submit">Enviar pedido pelo WhatsApp</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="local" style="padding-top:20px">
+  <div class="wrap">
+    <span class="kicker">Contato</span>
+    <h2 class="cg">Asa Sul, Brasília</h2>
+    <div class="local">
+      <div class="box"><dl>
+        <div><dt>WhatsApp</dt><dd><a href="https://wa.me/5561996016862" target="_blank" rel="noopener">(61) 99601-6862</a></dd></div>
+        <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/chofftattoo/" target="_blank" rel="noopener">@chofftattoo</a></dd></div>
+        <div><dt>Região</dt><dd>Asa Sul · Brasília, DF</dd></div>
+        <div><dt>Endereço e horários</dt><dd>Combine pelo WhatsApp</dd></div>
+      </dl></div>
+      <a class="map" href="https://www.google.com/maps/place/?q=place_id:ChIJL1s63YQ5WpMR2cApkLjZgOg" target="_blank" rel="noopener">
+        <div><div class="pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg></div><strong>Ver no Google Maps</strong><br><span>Abrir a localização</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© Choff Tattoo · Asa Sul · Brasília</span><span>Feito pela NovaTech</span></div></footer>
+
+<a class="wa-float" href="https://wa.me/5561996016862" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+</a>
+
+<script>
+const TIPO=["Arte autoral exclusiva","Flash disponível","Minha própria ideia","Ainda não sei"];
+let tipo="Arte autoral exclusiva";
+const $=id=>document.getElementById(id);
+const box=$("tipo");
+TIPO.forEach(t=>{
+  const b=document.createElement("button");b.type="button";b.textContent=t;b.setAttribute("aria-pressed",t===tipo);
+  b.onclick=()=>{tipo=t;[...box.children].forEach((c,i)=>c.setAttribute("aria-pressed",TIPO[i]===tipo));};
+  box.appendChild(b);
+});
+$("f").addEventListener("submit",e=>{
+  e.preventDefault();
+  let m="Olá, Choff! Aqui é "+$("nome").value.trim()+" e vim pelo site. Quero pedir um orçamento de tatuagem.";
+  m+="\nO que quero: "+tipo;
+  m+="\nLocal: "+$("local").value+" · Tamanho: "+$("tam").value;
+  const i=$("ideia").value.trim();if(i)m+="\nIdeia: "+i;
+  window.open("https://wa.me/5561996016862?text="+encodeURIComponent(m),"_blank","noopener");
+});
+</script>
+</body>
+</html>
