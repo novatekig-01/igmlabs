@@ -1,0 +1,573 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Patrícia Abrahão · Estética Integrativa · Asa Sul</title>
+<meta name="description" content="Instituto Patrícia Abrahão. Estética integrativa na Asa Sul, Brasília. Agendamento de avaliação e mentoria para profissionais.">
+<meta property="og:title" content="Patrícia Abrahão · Estética Integrativa">
+<meta property="og:description" content="Estética integrativa na Asa Sul, Brasília. Agende sua avaliação ou conheça a mentoria.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --porcelana:#f6f1ea;
+  --areia:#ece2d6;
+  --nude:#dcc3b2;
+  --caramelo:#a8744f;
+  --caramelo2:#8a5c3c;
+  --espresso:#241a16;
+  --espresso2:#3a2b25;
+  --tinta:#2b211d;
+  --tinta2:#6d5c53;
+  --linha:rgba(43,33,29,.12);
+  --ouro:#c9a27a;
+  --r:22px;
+  --serif:"Cormorant Garamond",Georgia,serif;
+  --sans:"Manrope",system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--porcelana);color:var(--tinta);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 20px}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* topo */
+header{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .4s,box-shadow .4s,padding .4s;padding:18px 0}
+header.scrolled{background:rgba(246,241,234,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--linha);padding:10px 0}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.marca{display:flex;align-items:center;gap:12px}
+.mono{width:42px;height:42px;border-radius:50%;border:1px solid var(--caramelo);display:grid;place-items:center;font-family:var(--serif);font-size:19px;font-style:italic;color:var(--caramelo2);flex-shrink:0}
+.marca b{display:block;font-family:var(--serif);font-weight:500;font-size:20px;letter-spacing:.01em;line-height:1.05}
+.marca small{display:block;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--tinta2)}
+.links{display:flex;gap:28px;font-size:14px;color:var(--tinta2)}
+.links a{position:relative}
+.links a::after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:1px;background:var(--caramelo);transition:width .3s}
+.links a:hover::after{width:100%}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;padding:14px 24px;font-weight:600;font-size:14.5px;letter-spacing:.01em;transition:transform .25s,background .25s,box-shadow .25s;cursor:pointer;border:0;font-family:var(--sans)}
+.btn-escuro{background:var(--espresso);color:var(--porcelana)}
+.btn-escuro:hover{background:var(--caramelo2);transform:translateY(-2px);box-shadow:0 12px 30px -12px rgba(138,92,60,.6)}
+.btn-claro{background:transparent;color:var(--tinta);border:1px solid var(--tinta)}
+.btn-claro:hover{background:var(--tinta);color:var(--porcelana)}
+.btn-ouro{background:var(--ouro);color:var(--espresso)}
+.btn-ouro:hover{background:#d8b48e;transform:translateY(-2px)}
+.btn svg{width:16px;height:16px}
+.nav .btn{padding:11px 20px;font-size:13.5px}
+
+/* hero */
+.hero{position:relative;padding:140px 0 70px;min-height:100vh;display:flex;align-items:center;overflow:hidden}
+.hero::before{content:"";position:absolute;top:-10%;right:-15%;width:70vw;max-width:900px;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 40%,rgba(220,195,178,.75),rgba(246,241,234,0) 62%);z-index:-1}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--caramelo2);font-weight:600}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--caramelo)}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,7vw,92px);line-height:.98;letter-spacing:-.015em;margin:22px 0 24px}
+h1 em{font-style:italic;color:var(--caramelo2)}
+.lead{font-size:clamp(16px,1.6vw,18.5px);color:var(--tinta2);max-width:520px}
+.caminhos{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:36px;max-width:560px}
+.caminho{position:relative;display:block;padding:22px 22px 20px;border-radius:var(--r);border:1px solid var(--linha);background:rgba(255,255,255,.55);backdrop-filter:blur(6px);transition:transform .35s,border-color .35s,background .35s;overflow:hidden}
+.caminho:hover{transform:translateY(-4px);border-color:var(--caramelo);background:#fff}
+.caminho span{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--tinta2)}
+.caminho strong{display:block;font-family:var(--serif);font-weight:500;font-size:25px;line-height:1.1;margin:8px 0 14px}
+.caminho i{font-style:normal;font-size:13.5px;font-weight:600;color:var(--caramelo2);display:inline-flex;gap:8px;align-items:center}
+.caminho.escuro{background:var(--espresso);color:var(--porcelana);border-color:var(--espresso)}
+.caminho.escuro span{color:#bfa898}
+.caminho.escuro i{color:var(--ouro)}
+.caminho.escuro:hover{background:var(--espresso2)}
+
+.visual{position:relative;aspect-ratio:4/5;max-width:470px;margin-left:auto;width:100%}
+.arco{position:absolute;inset:0;border-radius:240px 240px 26px 26px;background:linear-gradient(165deg,#e8d5c6 0%,#cfae96 55%,#a8744f 100%);overflow:hidden;box-shadow:0 40px 80px -40px rgba(58,43,37,.55)}
+.arco::after{content:"";position:absolute;inset:14px;border-radius:226px 226px 18px 18px;border:1px solid rgba(255,255,255,.45)}
+.arco svg{position:absolute;inset:0;width:100%;height:100%}
+.traco{fill:none;stroke:rgba(255,250,244,.9);stroke-width:1.6;stroke-linecap:round;stroke-dasharray:1400;stroke-dashoffset:1400;animation:desenha 3.2s .4s cubic-bezier(.6,.1,.2,1) forwards}
+@keyframes desenha{to{stroke-dashoffset:0}}
+.selo{position:absolute;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-radius:18px;padding:14px 18px;box-shadow:0 20px 40px -20px rgba(36,26,22,.45);display:flex;align-items:center;gap:12px;animation:flutua 6s ease-in-out infinite}
+.selo b{font-family:var(--serif);font-size:30px;font-weight:500;line-height:1}
+.selo small{font-size:11.5px;color:var(--tinta2);line-height:1.3;display:block}
+.selo.s1{left:-34px;bottom:18%}
+.selo.s2{right:-22px;top:14%;animation-delay:-3s}
+.estrelas{color:var(--caramelo);font-size:12px;letter-spacing:2px}
+@keyframes flutua{50%{transform:translateY(-10px)}}
+
+/* faixa */
+.faixa{background:var(--espresso);color:var(--nude);overflow:hidden;padding:18px 0;white-space:nowrap}
+.faixa .trilho{display:inline-flex;gap:46px;animation:corre 38s linear infinite;font-family:var(--serif);font-style:italic;font-size:23px}
+.faixa span{display:inline-flex;align-items:center;gap:46px}
+.faixa span::after{content:"✦";font-style:normal;font-size:12px;color:var(--ouro)}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+section{padding:110px 0}
+.titulo{font-family:var(--serif);font-weight:400;font-size:clamp(36px,5vw,62px);line-height:1.02;letter-spacing:-.01em;margin:18px 0 18px}
+.titulo em{font-style:italic;color:var(--caramelo2)}
+.sub{color:var(--tinta2);max-width:560px;font-size:17px}
+
+/* numeros */
+.numeros{padding:70px 0;border-bottom:1px solid var(--linha)}
+.num-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.num{padding:8px 0 8px 22px;border-left:1px solid var(--linha)}
+.num b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(40px,5vw,60px);line-height:1;color:var(--espresso)}
+.num small{display:block;margin-top:10px;font-size:13.5px;color:var(--tinta2);max-width:200px}
+.num a{color:var(--caramelo2);font-weight:600;border-bottom:1px solid currentColor}
+
+/* abordagem */
+.pilares{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px}
+.pilar{padding:34px 30px 36px;border-radius:var(--r);background:#fff;border:1px solid var(--linha);position:relative;transition:transform .4s}
+.pilar:hover{transform:translateY(-6px)}
+.pilar .n{font-family:var(--serif);font-style:italic;font-size:54px;line-height:1;color:var(--nude)}
+.pilar h3{font-family:var(--serif);font-weight:500;font-size:29px;margin:18px 0 10px;line-height:1.1}
+.pilar p{color:var(--tinta2);font-size:15.5px}
+
+/* tratamentos */
+.trat{background:var(--areia)}
+.trat-topo{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:52px}
+.card{position:relative;padding:36px 34px;border-radius:var(--r);background:var(--porcelana);overflow:hidden;display:flex;flex-direction:column;min-height:280px;transition:transform .4s,box-shadow .4s}
+.card:hover{transform:translateY(-5px);box-shadow:0 30px 60px -35px rgba(58,43,37,.5)}
+.card .ic{width:58px;height:58px;border-radius:50%;background:var(--areia);display:grid;place-items:center;margin-bottom:24px}
+.card .ic svg{width:28px;height:28px;stroke:var(--caramelo2);fill:none;stroke-width:1.4}
+.card h3{font-family:var(--serif);font-weight:500;font-size:31px;line-height:1.08;margin-bottom:10px}
+.card p{color:var(--tinta2);font-size:15.5px;flex:1}
+.card a{margin-top:22px;font-weight:600;font-size:14px;color:var(--caramelo2);display:inline-flex;gap:8px;align-items:center}
+.card a:hover{gap:12px}
+.card a{transition:gap .25s}
+.card.destaque{background:var(--espresso);color:var(--porcelana)}
+.card.destaque p{color:#cdb8a9}
+.card.destaque .ic{background:var(--espresso2)}
+.card.destaque .ic svg{stroke:var(--ouro)}
+.card.destaque a{color:var(--ouro)}
+.tag{position:absolute;top:26px;right:26px;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:5px 11px;opacity:.75}
+.aviso{margin-top:26px;font-size:13px;color:var(--tinta2)}
+
+/* agendar */
+.agendar-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:start}
+.painel{background:#fff;border:1px solid var(--linha);border-radius:28px;padding:36px;box-shadow:0 40px 80px -60px rgba(58,43,37,.6)}
+.passo{margin-bottom:26px}
+.passo label{display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--tinta2);font-weight:600;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{border:1px solid var(--linha);background:var(--porcelana);border-radius:999px;padding:10px 16px;font-size:14px;font-family:var(--sans);color:var(--tinta);cursor:pointer;transition:all .25s}
+.chip:hover{border-color:var(--caramelo)}
+.chip.on{background:var(--espresso);color:var(--porcelana);border-color:var(--espresso)}
+.previa{margin-top:6px;background:var(--porcelana);border-radius:18px;padding:18px 20px;font-size:14.5px;color:var(--tinta);border:1px dashed var(--nude);min-height:84px}
+.previa small{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--tinta2);margin-bottom:6px}
+.painel .btn{width:100%;margin-top:20px;padding:16px}
+
+/* mentoria */
+.mentoria{background:var(--espresso);color:var(--porcelana);position:relative;overflow:hidden}
+.mentoria::before{content:"";position:absolute;left:-20%;bottom:-40%;width:70vw;max-width:800px;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(201,162,122,.22),rgba(36,26,22,0) 65%)}
+.mentoria .eyebrow{color:var(--ouro)}
+.mentoria .eyebrow::before{background:var(--ouro)}
+.mentoria .titulo em{color:var(--ouro)}
+.mentoria .sub{color:#cdb8a9}
+.men-grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.paises{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pais{border:1px solid rgba(201,162,122,.35);border-radius:var(--r);padding:30px 26px;background:rgba(255,255,255,.03)}
+.pais b{display:block;font-family:var(--serif);font-weight:500;font-size:34px;line-height:1}
+.pais small{display:block;margin-top:8px;color:#bfa898;font-size:13.5px}
+.pais.largo{grid-column:span 2;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.pais.largo p{color:#cdb8a9;font-size:15px;max-width:340px}
+.separado{margin-top:26px;display:flex;gap:12px;align-items:flex-start;font-size:14px;color:#cdb8a9}
+.separado svg{width:20px;height:20px;flex-shrink:0;stroke:var(--ouro);fill:none;stroke-width:1.6;margin-top:2px}
+
+/* consulta */
+.etapas{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:56px;border-top:1px solid var(--linha)}
+.etapa{padding:34px 30px 10px 0}
+.etapa+.etapa{padding-left:30px;border-left:1px solid var(--linha)}
+.etapa .n{font-size:12px;letter-spacing:.2em;color:var(--caramelo2);font-weight:700}
+.etapa h3{font-family:var(--serif);font-weight:500;font-size:28px;margin:12px 0 8px;line-height:1.1}
+.etapa p{color:var(--tinta2);font-size:15.5px}
+
+/* avaliacoes */
+.prova{background:var(--areia);text-align:center}
+.prova .grande{font-family:var(--serif);font-size:clamp(90px,14vw,170px);font-weight:400;line-height:.9;color:var(--espresso)}
+.prova .estrelas{font-size:22px;letter-spacing:8px;margin:10px 0 14px}
+.prova p{color:var(--tinta2);max-width:520px;margin:0 auto 28px}
+
+/* faq */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}
+details{border-bottom:1px solid var(--linha);padding:22px 0}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;font-family:var(--serif);font-size:24px;font-weight:500;line-height:1.2}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--sans);font-weight:300;font-size:26px;color:var(--caramelo2);transition:transform .3s;line-height:1}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--tinta2);margin-top:12px;font-size:15.5px;max-width:600px}
+
+/* final */
+.final{padding:120px 0;text-align:center;position:relative}
+.final .titulo{max-width:820px;margin:18px auto 22px}
+.final .sub{margin:0 auto 36px}
+.final .acoes{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+footer{background:var(--espresso);color:#cdb8a9;padding:70px 0 34px;font-size:14px}
+.rod{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px}
+footer h4{font-family:var(--serif);font-weight:500;font-size:24px;color:var(--porcelana);margin-bottom:12px}
+footer a{border-bottom:1px solid rgba(205,184,169,.35)}
+footer a:hover{color:var(--porcelana)}
+footer li{list-style:none;margin-bottom:8px}
+.legal{margin-top:46px;padding-top:24px;border-top:1px solid rgba(205,184,169,.18);font-size:12.5px;color:#a08a7c;display:grid;gap:8px}
+
+.flutuante{position:fixed;right:18px;bottom:18px;z-index:40;width:58px;height:58px;border-radius:50%;background:var(--espresso);display:grid;place-items:center;box-shadow:0 16px 30px -10px rgba(36,26,22,.6);transition:transform .3s}
+.flutuante:hover{transform:scale(1.07)}
+.flutuante svg{width:26px;height:26px;fill:var(--ouro)}
+
+.rv{opacity:0;transform:translateY(28px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+
+@media (max-width:980px){
+  .links{display:none}
+  .hero{padding:120px 0 60px;min-height:auto}
+  .hero-grid,.agendar-grid,.men-grid,.faq-grid{grid-template-columns:1fr;gap:44px}
+  .visual{margin:10px auto 0;max-width:380px}
+  .num-grid{grid-template-columns:repeat(2,1fr);row-gap:34px}
+  .pilares,.etapas{grid-template-columns:1fr}
+  .etapa+.etapa{padding-left:0;border-left:0;border-top:1px solid var(--linha)}
+  .etapa{padding-right:0}
+  .rod{grid-template-columns:1fr 1fr}
+  .rod>div:first-child{grid-column:span 2}
+}
+@media (max-width:640px){
+  section{padding:80px 0}
+  .wrap{padding:0 16px}
+  .marca small{display:none}
+  .nav .btn{padding:10px 15px;font-size:12.5px}
+  .caminhos{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
+  .card{padding:30px 24px;min-height:0}
+  .selo.s1{left:-6px}
+  .selo.s2{right:-6px}
+  .selo b{font-size:25px}
+  .painel{padding:26px 20px}
+  .paises{grid-template-columns:1fr}
+  .pais.largo{grid-column:auto}
+  .rod{grid-template-columns:1fr}
+  .rod>div:first-child{grid-column:auto}
+  summary{font-size:21px}
+  .faixa .trilho{font-size:19px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .traco{stroke-dashoffset:0}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header id="topo">
+  <div class="wrap nav">
+    <a href="#inicio" class="marca">
+      <span class="mono">PA</span>
+      <span><b>Patrícia Abrahão</b><small>Estética Integrativa</small></span>
+    </a>
+    <nav class="links">
+      <a href="#abordagem">Abordagem</a>
+      <a href="#tratamentos">Tratamentos</a>
+      <a href="#mentoria">Mentoria</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a href="#agendar" class="btn btn-escuro">Agendar avaliação</a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow rv">Estética Integrativa · Asa Sul, Brasília</span>
+      <h1 class="rv d1">Cuidado que olha para o <em>corpo inteiro.</em></h1>
+      <p class="lead rv d2">Avaliação individual, um plano pensado para a sua rotina e acompanhamento de perto. Tudo começa com uma conversa.</p>
+      <div class="caminhos rv d3">
+        <a href="#agendar" class="caminho">
+          <span>Para você</span>
+          <strong>Quero cuidar de mim</strong>
+          <i>Agendar avaliação →</i>
+        </a>
+        <a href="#mentoria" class="caminho escuro">
+          <span>Para profissionais</span>
+          <strong>Quero aprender com a Patrícia</strong>
+          <i>Conhecer a mentoria →</i>
+        </a>
+      </div>
+    </div>
+    <div class="visual rv d2" aria-hidden="true">
+      <div class="arco">
+        <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
+          <path class="traco" d="M215 70c-26 6-40 30-36 58 3 22 18 36 18 58 0 30-36 40-44 78-7 34 12 62 18 96 6 33-8 64-4 104"/>
+          <path class="traco" d="M222 182c30 14 52 40 54 76 2 32-20 52-22 84-2 30 16 56 14 98" style="animation-delay:.9s"/>
+          <path class="traco" d="M197 186c-18 8-40 14-58 34" style="animation-delay:1.4s"/>
+          <path class="traco" d="M176 300c14 10 40 14 64 6" style="animation-delay:1.8s"/>
+          <circle class="traco" cx="206" cy="112" r="0.1" style="animation-delay:2s"/>
+          <path class="traco" d="M60 430c60-30 120-34 180-14s110 12 150-10" style="animation-delay:2.2s;stroke:rgba(255,250,244,.45)"/>
+        </svg>
+      </div>
+      <div class="selo s1">
+        <b>5,0</b>
+        <span><span class="estrelas">★★★★★</span><small>71 avaliações<br>no Google</small></span>
+      </div>
+      <div class="selo s2">
+        <b>10,3 mil</b>
+        <small>pessoas acompanham<br>no Instagram</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="faixa" aria-hidden="true">
+  <div class="trilho">
+    <span>Estética integrativa</span><span>Avaliação individual</span><span>Corpo e contorno</span><span>Lipedema com acompanhamento</span><span>Mentoria na Espanha</span><span>Mentoria em Portugal</span><span>Asa Sul, Brasília</span>
+    <span>Estética integrativa</span><span>Avaliação individual</span><span>Corpo e contorno</span><span>Lipedema com acompanhamento</span><span>Mentoria na Espanha</span><span>Mentoria em Portugal</span><span>Asa Sul, Brasília</span>
+  </div>
+</div>
+
+<div class="numeros">
+  <div class="wrap num-grid">
+    <div class="num rv"><b data-n="5.0" data-dec="1">0</b><small>de nota no Google, <a href="https://www.google.com/maps/search/?api=1&query=Instituto+Patr%C3%ADcia+Abrah%C3%A3o+-+Cl%C3%ADnica+de+Est%C3%A9tica&query_place_id=ChIJaf4Ll007WpMRGzJpMEU21IQ" target="_blank" rel="noopener">ver avaliações</a></small></div>
+    <div class="num rv d1"><b data-n="71">0</b><small>avaliações de quem passou pelo instituto</small></div>
+    <div class="num rv d2"><b>10,3 mil</b><small>pessoas acompanham o trabalho no Instagram</small></div>
+    <div class="num rv d3"><b data-n="2">0</b><small>países com turmas de mentoria, Espanha e Portugal</small></div>
+  </div>
+</div>
+
+<section id="abordagem">
+  <div class="wrap">
+    <span class="eyebrow rv">A abordagem</span>
+    <h2 class="titulo rv d1">Integrativa, do <em>primeiro olhar</em> ao acompanhamento.</h2>
+    <p class="sub rv d2">Cada pessoa chega com uma história, uma rotina e um objetivo. O cuidado começa por entender isso.</p>
+    <div class="pilares">
+      <div class="pilar rv"><span class="n">01</span><h3>Escuta</h3><p>Uma avaliação sem pressa, para entender o que incomoda, a sua rotina e o que você espera do tratamento.</p></div>
+      <div class="pilar rv d1"><span class="n">02</span><h3>Plano</h3><p>Um caminho pensado para você, combinando técnicas e cuidados de forma integrada, sem fórmula pronta.</p></div>
+      <div class="pilar rv d2"><span class="n">03</span><h3>Acompanhamento</h3><p>Retornos e ajustes ao longo do processo, com a Patrícia acompanhando cada etapa de perto.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="trat" id="tratamentos">
+  <div class="wrap">
+    <div class="trat-topo">
+      <div>
+        <span class="eyebrow rv">Tratamentos</span>
+        <h2 class="titulo rv d1">O cuidado certo <em>para cada fase.</em></h2>
+      </div>
+      <p class="sub rv d2">A indicação de cada tratamento é feita na avaliação, de acordo com o seu caso.</p>
+    </div>
+    <div class="cards">
+      <article class="card destaque rv">
+        <span class="tag">Mais procurado</span>
+        <div class="ic"><svg viewBox="0 0 32 32"><path d="M10 4c-2 6 0 10 2 13s2 8 0 11M22 4c2 6 0 10-2 13s-2 8 0 11M12 17h8"/></svg></div>
+        <h3>Corpo e contorno</h3>
+        <p>Protocolos corporais combinados para quem quer cuidar do abdômen e do contorno do corpo, com avaliação e acompanhamento.</p>
+        <a href="#" data-wa="Olá, Patrícia! Vim pelo site e quero saber mais sobre os tratamentos de corpo e contorno.">Quero saber mais →</a>
+      </article>
+      <article class="card rv d1">
+        <div class="ic"><svg viewBox="0 0 32 32"><path d="M16 4v24M9 9c3 2 11 2 14 0M8 16c4 2.5 12 2.5 16 0M9 23c3 2 11 2 14 0"/></svg></div>
+        <h3>Cuidado estético no lipedema</h3>
+        <p>Um cuidado estético pensado para quem convive com o lipedema, sempre complementar ao acompanhamento médico.</p>
+        <a href="#" data-wa="Olá, Patrícia! Vim pelo site e quero saber mais sobre o cuidado estético para lipedema.">Quero saber mais →</a>
+      </article>
+      <article class="card rv">
+        <div class="ic"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="11"/><path d="M16 9v7l5 3"/></svg></div>
+        <h3>Tecnologias corporais</h3>
+        <p>Equipamentos e técnicas que entram no plano quando fazem sentido para você, explicados com clareza antes de começar.</p>
+        <a href="#" data-wa="Olá, Patrícia! Vim pelo site e quero saber mais sobre as tecnologias corporais.">Quero saber mais →</a>
+      </article>
+      <article class="card rv d1">
+        <div class="ic"><svg viewBox="0 0 32 32"><path d="M16 27s-10-6-10-13a5.5 5.5 0 0 1 10-3 5.5 5.5 0 0 1 10 3c0 7-10 13-10 13z"/></svg></div>
+        <h3>Bem-estar e autocuidado</h3>
+        <p>Momentos de cuidado para desacelerar, com a mesma atenção integrativa em cada atendimento.</p>
+        <a href="#" data-wa="Olá, Patrícia! Vim pelo site e quero saber mais sobre os cuidados de bem-estar.">Quero saber mais →</a>
+      </article>
+    </div>
+    <p class="aviso rv">Resultados variam de pessoa para pessoa. Na avaliação a gente conversa sobre o que esperar no seu caso.</p>
+  </div>
+</section>
+
+<section id="agendar">
+  <div class="wrap agendar-grid">
+    <div>
+      <span class="eyebrow rv">Agendamento</span>
+      <h2 class="titulo rv d1">Sua avaliação em <em>30 segundos.</em></h2>
+      <p class="sub rv d2">Escolha as opções ao lado e a sua mensagem já chega pronta no WhatsApp do instituto. Sem formulário, sem espera para explicar tudo de novo.</p>
+    </div>
+    <div class="painel rv d2">
+      <div class="passo">
+        <label>O que você procura</label>
+        <div class="chips" data-grupo="objetivo">
+          <button class="chip" type="button">Corpo e contorno</button>
+          <button class="chip" type="button">Cuidado no lipedema</button>
+          <button class="chip" type="button">Bem-estar</button>
+          <button class="chip" type="button">Ainda não sei</button>
+        </div>
+      </div>
+      <div class="passo">
+        <label>Melhor período</label>
+        <div class="chips" data-grupo="periodo">
+          <button class="chip" type="button">Manhã</button>
+          <button class="chip" type="button">Tarde</button>
+          <button class="chip" type="button">Noite</button>
+        </div>
+      </div>
+      <div class="passo">
+        <label>Você é</label>
+        <div class="chips" data-grupo="tipo">
+          <button class="chip" type="button">Primeira vez</button>
+          <button class="chip" type="button">Já sou cliente</button>
+        </div>
+      </div>
+      <div class="previa"><small>Sua mensagem</small><span id="msg">Olá, Patrícia! Vim pelo site e quero agendar uma avaliação.</span></div>
+      <a href="#" id="enviar" class="btn btn-escuro">Enviar pelo WhatsApp
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.7 15l-1.3 5 5.1-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.8-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.2z"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="mentoria" id="mentoria">
+  <div class="wrap men-grid">
+    <div>
+      <span class="eyebrow rv">Para profissionais</span>
+      <h2 class="titulo rv d1">Mentoria que já <em>atravessou o oceano.</em></h2>
+      <p class="sub rv d2">A Patrícia leva a sua forma de trabalhar para profissionais da estética no Brasil e fora dele, com turmas na Espanha e em Portugal.</p>
+      <div class="separado rv d3">
+        <svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+        <span>Quem quer aprender tem um caminho só seu, separado do agendamento das clientes. Cada conversa chega no lugar certo.</span>
+      </div>
+    </div>
+    <div class="paises">
+      <div class="pais rv"><b>Espanha</b><small>Turmas de mentoria</small></div>
+      <div class="pais rv d1"><b>Portugal</b><small>Turmas de mentoria</small></div>
+      <div class="pais largo rv d2">
+        <p>Formatos, datas e vagas são passados direto pela equipe da mentoria.</p>
+        <a href="#" class="btn btn-ouro" data-wa="Olá, Patrícia! Sou profissional da estética e quero saber sobre a próxima turma da mentoria.">Quero saber da mentoria</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="eyebrow rv">Primeira consulta</span>
+    <h2 class="titulo rv d1">Como funciona <em>a sua primeira vez.</em></h2>
+    <div class="etapas">
+      <div class="etapa rv"><span class="n">ETAPA 01</span><h3>Você chama</h3><p>Pelo WhatsApp, já com o que procura e o melhor horário. A equipe confirma o dia com você.</p></div>
+      <div class="etapa rv d1"><span class="n">ETAPA 02</span><h3>Avaliação</h3><p>Uma conversa com calma sobre o seu objetivo, a sua rotina e o seu histórico.</p></div>
+      <div class="etapa rv d2"><span class="n">ETAPA 03</span><h3>Seu plano</h3><p>Você sai sabendo o caminho indicado, as etapas e como vai ser o acompanhamento.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="prova">
+  <div class="wrap">
+    <span class="eyebrow rv">No Google</span>
+    <div class="grande rv d1">5,0</div>
+    <div class="estrelas rv d1">★★★★★</div>
+    <p class="rv d2">71 avaliações de quem já passou pelo instituto. As palavras são delas, e ficam no Google para quem quiser ler.</p>
+    <a class="btn btn-claro rv d3" href="https://www.google.com/maps/search/?api=1&query=Instituto+Patr%C3%ADcia+Abrah%C3%A3o+-+Cl%C3%ADnica+de+Est%C3%A9tica&query_place_id=ChIJaf4Ll007WpMRGzJpMEU21IQ" target="_blank" rel="noopener">Ler as avaliações no Google</a>
+  </div>
+</section>
+
+<section id="duvidas">
+  <div class="wrap faq-grid">
+    <div>
+      <span class="eyebrow rv">Dúvidas</span>
+      <h2 class="titulo rv d1">Antes de <em>você chamar.</em></h2>
+    </div>
+    <div class="rv d1">
+      <details><summary>Preciso de indicação médica?</summary><p>Para a maioria dos cuidados, não. No caso do lipedema, o cuidado estético é complementar ao acompanhamento médico, e a gente conversa sobre isso na avaliação.</p></details>
+      <details><summary>Quanto custa?</summary><p>Os valores dependem do plano indicado para você. Depois da avaliação, tudo é passado com clareza pelo WhatsApp.</p></details>
+      <details><summary>Onde fica o instituto?</summary><p>Na Asa Sul, em Brasília. A localização exata está no <a href="https://www.google.com/maps/search/?api=1&query=Instituto+Patr%C3%ADcia+Abrah%C3%A3o+-+Cl%C3%ADnica+de+Est%C3%A9tica&query_place_id=ChIJaf4Ll007WpMRGzJpMEU21IQ" target="_blank" rel="noopener" style="color:var(--caramelo2);border-bottom:1px solid currentColor">Google Maps</a>.</p></details>
+      <details><summary>Sou profissional, como funciona a mentoria?</summary><p>Formatos, datas e vagas são passados pela equipe da mentoria. Use o botão da mentoria, que a sua mensagem já chega identificada.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <span class="eyebrow rv">Vamos conversar</span>
+    <h2 class="titulo rv d1">O primeiro passo é <em>uma conversa.</em></h2>
+    <p class="sub rv d2">Conte o que você procura e a equipe te responde com o melhor horário.</p>
+    <div class="acoes rv d3">
+      <a href="#" class="btn btn-escuro" data-wa="Olá, Patrícia! Vim pelo site e quero agendar uma avaliação.">Agendar avaliação</a>
+      <a href="#mentoria" class="btn btn-claro">Sou profissional</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="rod">
+      <div>
+        <h4>Instituto Patrícia Abrahão</h4>
+        <p>Estética integrativa na Asa Sul, Brasília - DF.</p>
+      </div>
+      <div>
+        <ul>
+          <li><a href="#" data-wa="Olá, Patrícia! Vim pelo site e quero agendar uma avaliação.">WhatsApp</a></li>
+          <li><a href="https://www.instagram.com/institutopatriciaabrahao/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&query=Instituto+Patr%C3%ADcia+Abrah%C3%A3o+-+Cl%C3%ADnica+de+Est%C3%A9tica&query_place_id=ChIJaf4Ll007WpMRGzJpMEU21IQ" target="_blank" rel="noopener">Como chegar</a></li>
+        </ul>
+      </div>
+      <div>
+        <ul>
+          <li><a href="#abordagem">Abordagem</a></li>
+          <li><a href="#tratamentos">Tratamentos</a></li>
+          <li><a href="#mentoria">Mentoria</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>Responsável técnica: Patrícia Abrahão. Registro profissional [a confirmar].</span>
+      <span>Conteúdo de caráter informativo, não substitui avaliação profissional. Resultados variam de pessoa para pessoa.</span>
+      <span>Site de demonstração feito pela NovaTech. Ilustrações no lugar das fotos: as fotos reais do instituto entram só com autorização.</span>
+    </div>
+  </div>
+</footer>
+
+<a href="#" class="flutuante" aria-label="Falar no WhatsApp" data-wa="Olá, Patrícia! Vim pelo site e quero agendar uma avaliação.">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.7 15l-1.3 5 5.1-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.8-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.2z"/></svg>
+</a>
+
+<script>
+const NUM='5561984370165';
+const wa=t=>'https://wa.me/'+NUM+'?text='+encodeURIComponent(t);
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href=wa(a.dataset.wa);a.target='_blank';a.rel='noopener'});
+
+const topo=document.getElementById('topo');
+const onScroll=()=>topo.classList.toggle('scrolled',scrollY>30);
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+const conta=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting)return;const el=e.target;conta.unobserve(el);
+  const alvo=parseFloat(el.dataset.n),dec=+(el.dataset.dec||0),t0=performance.now();
+  const f=t=>{const p=Math.min((t-t0)/1400,1),v=alvo*(1-Math.pow(1-p,3));el.textContent=v.toFixed(dec).replace('.',',');if(p<1)requestAnimationFrame(f)};
+  requestAnimationFrame(f);
+}),{threshold:.5});
+document.querySelectorAll('[data-n]').forEach(el=>conta.observe(el));
+
+const esc={objetivo:'',periodo:'',tipo:''};
+const msgEl=document.getElementById('msg'),enviar=document.getElementById('enviar');
+function monta(){
+  let m='Olá, Patrícia! Vim pelo site e quero agendar uma avaliação.';
+  if(esc.objetivo)m+=esc.objetivo==='Ainda não sei'?' Ainda não sei qual cuidado é o ideal para mim.':' Tenho interesse em '+esc.objetivo.toLowerCase()+'.';
+  const per={'Manhã':'de manhã','Tarde':'à tarde','Noite':'à noite'};
+  if(esc.periodo)m+=' Prefiro horário '+per[esc.periodo]+'.';
+  if(esc.tipo)m+=esc.tipo==='Primeira vez'?' É a minha primeira vez no instituto.':' Já sou cliente.';
+  msgEl.textContent=m;enviar.href=wa(m);
+}
+document.querySelectorAll('.chips').forEach(g=>g.addEventListener('click',e=>{
+  const b=e.target.closest('.chip');if(!b)return;
+  g.querySelectorAll('.chip').forEach(c=>c.classList.remove('on'));b.classList.add('on');
+  esc[g.dataset.grupo]=b.textContent.trim();monta();
+}));
+enviar.target='_blank';enviar.rel='noopener';monta();
+</script>
+</body>
+</html>
