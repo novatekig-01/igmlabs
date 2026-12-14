@@ -44,23 +44,26 @@ img{display:block;max-width:100%}
 .barra{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;max-width:1180px;width:100%;margin:0 auto}
 .barra .mono{color:var(--cinza)}
 .barra a.mono{color:var(--laranja);border-bottom:1px solid currentColor;padding-bottom:3px}
-.palco{flex:1;display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;max-width:1180px;width:100%;margin:0 auto;padding:10px 22px 70px}
-.palco>*{min-width:0}
+.fundo-foto{position:absolute;top:0;bottom:0;right:0;left:44%;z-index:0;overflow:hidden}
+@media (max-width:920px){.fundo-foto{left:0}}
+.fundo-foto img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;animation:respira 16s ease-out both}
+@keyframes respira{from{transform:scale(1.08)}to{transform:scale(1)}}
+.fundo-foto::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(90deg,var(--fundo) 0%,rgba(15,26,32,.6) 22%,rgba(15,26,32,.05) 55%),
+  linear-gradient(0deg,var(--fundo) 0%,rgba(15,26,32,0) 30%)}
+.topo .barra{position:relative;z-index:2}
+.palco{position:relative;z-index:2;flex:1;display:flex;align-items:center;max-width:1180px;width:100%;margin:0 auto;padding:20px 22px 80px}
+.palco>div{max-width:560px}
 h1{font:400 clamp(68px,11vw,150px)/.86 var(--titulo);letter-spacing:-.02em;margin:18px 0 4px}
 h1 em{display:block;font-style:italic;color:var(--laranja);font-size:.52em;letter-spacing:0;margin-top:10px}
-.frase{font-size:clamp(18px,1.9vw,21px);max-width:520px;margin:24px 0 30px;color:#d9d3c8}
+.frase{font-size:clamp(18px,1.9vw,21px);max-width:520px;margin:24px 0 30px;color:#e2ddd3}
 .frase b{color:var(--papel);font-weight:600}
 .acoes{display:flex;flex-direction:column;align-items:flex-start;gap:18px}
-.nota{display:flex;align-items:center;gap:10px;font-size:14.5px;color:var(--cinza)}
+.nota{display:flex;align-items:center;gap:10px;font-size:14.5px;color:#c3cbce}
 .nota b{font:400 26px/1 var(--titulo);color:var(--papel)}
 .nota span{color:var(--laranja);letter-spacing:3px}
-.foto-topo{position:relative;justify-self:end;width:100%;max-width:440px}
-.foto-topo .img{aspect-ratio:4/5;border-radius:220px 220px 18px 18px;overflow:hidden;border:1px solid var(--linha)}
-.foto-topo img{width:100%;height:100%;object-fit:cover;animation:respira 14s ease-out both}
-@keyframes respira{from{transform:scale(1.08)}to{transform:scale(1)}}
-.foto-topo figcaption{position:absolute;right:-12px;bottom:28px;background:var(--papel);color:var(--fundo);border-radius:14px;padding:12px 16px;font:500 11px/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;box-shadow:0 18px 30px -18px rgba(0,0,0,.8)}
-.foto-topo figcaption b{display:block;font:400 22px/1 var(--titulo);letter-spacing:0;text-transform:none;margin-bottom:4px}
-.foto-topo figcaption i{font-style:normal;color:var(--turquesa)}
+.credito{position:absolute;right:22px;bottom:26px;z-index:2;font:500 11px/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:rgba(241,236,227,.75)}
+.credito i{font-style:normal;color:var(--turquesa)}
 
 /* 2008 */
 .ano{background:var(--papel);color:var(--fundo);overflow:hidden}
@@ -139,8 +142,10 @@ footer a:hover{color:var(--laranja)}
 .js .surge.ve{opacity:1;transform:none}
 
 @media (max-width:920px){
-  .palco{grid-template-columns:1fr;gap:40px;padding-top:4px}
-  .foto-topo{justify-self:center;max-width:360px;order:-1}
+  .fundo-foto img{object-position:58% 30%}
+  .fundo-foto::after{background:linear-gradient(0deg,var(--fundo) 0%,rgba(15,26,32,.95) 38%,rgba(15,26,32,.45) 62%,rgba(15,26,32,.2) 100%)}
+  .palco{align-items:flex-end;padding-bottom:40px}
+  .credito{top:58px;bottom:auto;right:20px}
   .ano-grid,.onde-grid{grid-template-columns:1fr;gap:20px}
   .passos{grid-template-columns:1fr;border-top:0}
   .passo,.passo+.passo{padding:26px 0 0;border-left:0;border-top:1px solid var(--linha)}
@@ -149,8 +154,6 @@ footer a:hover{color:var(--laranja)}
   section{padding:90px 0}
   .w,.barra,.palco{padding-left:20px;padding-right:20px}
   .barra a.mono{display:none}
-  .foto-topo{max-width:290px}
-  .foto-topo figcaption{right:-6px;bottom:18px}
   .btn,.btn-linha{width:100%}
   .acoes{align-items:stretch;width:100%}
   .grade{grid-template-columns:1fr}
@@ -169,6 +172,8 @@ footer a:hover{color:var(--laranja)}
 <body>
 
 <header class="topo">
+  <div class="fundo-foto" aria-hidden="true"><img src="medusa.jpg" alt="" width="900" height="1117"></div>
+  <p class="credito">Medusa · realismo · olho <i>turquesa</i></p>
   <div class="barra">
     <span class="mono">Guará · QE 40 · Sala 305</span>
     <a class="mono" href="#" data-wa="Olá, Alisson! Vi o site e queria agendar uma tatuagem.">Agendar</a>
@@ -186,10 +191,7 @@ footer a:hover{color:var(--laranja)}
         <p class="nota"><b>5,0</b><span aria-hidden="true">★★★★★</span>6 avaliações no Google</p>
       </div>
     </div>
-    <figure class="foto-topo surge">
-      <div class="img"><img src="medusa.jpg" alt="Tatuagem de medusa em realismo no braço" width="900" height="1117"></div>
-      <figcaption><b>Medusa</b>Realismo · olho <i>turquesa</i></figcaption>
-    </figure>
+    
   </div>
 </header>
 
